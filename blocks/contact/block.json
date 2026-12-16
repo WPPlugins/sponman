@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sponsor-manager/contact",
+	"title": "Sponsor contact",
+	"category": "widgets",
+	"icon": "email",
+	"description": "Shows logo and contact data of the organization, with a button to get in touch.",
+	"keywords": [ "sponsor", "contact", "partner" ],
+	"textdomain": "sponman",
+	"attributes": {
+		"showTitle": { "type": "boolean", "default": true },
+		"title": { "type": "string", "default": "" },
+		"heading": { "type": "string", "enum": [ "h2", "h3", "h4" ], "default": "h3" },
+		"text": { "type": "string", "default": "" },
+		"showLogo": { "type": "boolean", "default": true },
+		"showName": { "type": "boolean", "default": true },
+		"showAddress": { "type": "boolean", "default": true },
+		"showEmail": { "type": "boolean", "default": true },
+		"showPhone": { "type": "boolean", "default": true },
+		"showWebsite": { "type": "boolean", "default": true },
+		"showButton": { "type": "boolean", "default": true },
+		"buttonText": { "type": "string", "default": "" },
+		"buttonPage": { "type": "integer", "default": 0 },
+		"buttonUrl": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"html": false
+	},
+	"editorScript": "sponman-block-contact",
+	"style": "sponman-public"
+}

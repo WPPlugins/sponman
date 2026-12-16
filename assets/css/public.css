@@ -1,0 +1,346 @@
+/**
+ * Sponsor Manager - public sponsor displays.
+ *
+ * Deliberately plain: colors and fonts come from the theme. Sizes can be adjusted with the
+ * custom properties on .sponman-sponsors.
+ */
+
+.sponman-sponsors {
+	--sponman-gap: 24px;
+	--sponman-logo-height: 90px;
+	--sponman-list-logo-width: 180px;
+	--sponman-item-bg: transparent;
+	--sponman-item-border: transparent;
+	--sponman-item-radius: 0;
+	--sponman-item-padding: 16px;
+	--sponman-item-border-width: 1px;
+	--sponman-cols-md: 3;
+	--sponman-cols-sm: 2;
+	margin: 0 0 1.5em;
+}
+
+.sponman-sponsors__group + .sponman-sponsors__group {
+	margin-top: calc(var(--sponman-gap) * 1.5);
+}
+
+.sponman-sponsors__heading {
+	margin: 0 0 var(--sponman-gap);
+}
+
+.sponman-sponsors .sponman-sponsors__items {
+	display: grid;
+	gap: var(--sponman-gap);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.sponman-sponsors .sponman-sponsor {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.sponman-sponsor__link {
+	display: block;
+}
+
+.sponman-sponsor__link img.sponman-sponsor__logo {
+	transition: opacity 0.15s ease-in-out, transform 0.15s ease-in-out, filter 0.15s ease-in-out;
+}
+
+/* Hover effects on linked logos */
+
+.sponman-sponsors--hover-fade .sponman-sponsor__link:hover img.sponman-sponsor__logo,
+.sponman-sponsors--hover-fade .sponman-sponsor__link:focus img.sponman-sponsor__logo {
+	opacity: 0.7;
+}
+
+.sponman-sponsors--hover-zoom .sponman-sponsor__link:hover img.sponman-sponsor__logo,
+.sponman-sponsors--hover-zoom .sponman-sponsor__link:focus img.sponman-sponsor__logo {
+	transform: scale(1.06);
+}
+
+.sponman-sponsors--hover-color img.sponman-sponsor__logo {
+	filter: grayscale(1);
+	opacity: 0.8;
+}
+
+.sponman-sponsors--hover-color .sponman-sponsor:hover img.sponman-sponsor__logo,
+.sponman-sponsors--hover-color .sponman-sponsor__link:focus img.sponman-sponsor__logo {
+	filter: none;
+	opacity: 1;
+}
+
+/* Background, border and rounded corners per sponsor */
+
+.sponman-sponsors--boxed .sponman-sponsor {
+	padding: var(--sponman-item-padding);
+	border: var(--sponman-item-border-width) solid var(--sponman-item-border);
+	border-radius: var(--sponman-item-radius);
+	background: var(--sponman-item-bg);
+}
+
+.sponman-sponsors img.sponman-sponsor__logo {
+	border-radius: var(--sponman-item-radius);
+}
+
+.sponman-sponsors--boxed img.sponman-sponsor__logo {
+	border-radius: 0;
+}
+
+.sponman-sponsors img.sponman-sponsor__logo {
+	display: block;
+	width: auto;
+	max-width: 100%;
+	height: auto;
+	max-height: var(--sponman-logo-height);
+	object-fit: contain;
+}
+
+.sponman-sponsor__name {
+	margin: 0;
+	font-weight: 600;
+}
+
+.sponman-sponsor__description > :first-child {
+	margin-top: 0.25em;
+}
+
+.sponman-sponsor__description > :last-child {
+	margin-bottom: 0;
+}
+
+.sponman-sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+
+/* Logo grid */
+
+.sponman-sponsors--grid .sponman-sponsors__items {
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	align-items: center;
+}
+
+.sponman-sponsors--grid.sponman-sponsors--cols-1 .sponman-sponsors__items {
+	grid-template-columns: minmax(0, 1fr);
+}
+
+.sponman-sponsors--grid.sponman-sponsors--cols-2 .sponman-sponsors__items {
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.sponman-sponsors--grid.sponman-sponsors--cols-3 .sponman-sponsors__items {
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.sponman-sponsors--grid.sponman-sponsors--cols-5 .sponman-sponsors__items {
+	grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.sponman-sponsors--grid.sponman-sponsors--cols-6 .sponman-sponsors__items {
+	grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.sponman-sponsors--grid.sponman-sponsors--cols-7 .sponman-sponsors__items {
+	grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.sponman-sponsors--grid.sponman-sponsors--cols-8 .sponman-sponsors__items {
+	grid-template-columns: repeat(8, minmax(0, 1fr));
+}
+
+.sponman-sponsors--grid .sponman-sponsor {
+	text-align: center;
+}
+
+.sponman-sponsors--grid .sponman-sponsor__media {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: var(--sponman-logo-height);
+}
+
+.sponman-sponsors--grid .sponman-sponsor__body {
+	margin-top: 8px;
+}
+
+.sponman-sponsors--grid.sponman-sponsors--align-left .sponman-sponsor {
+	text-align: left;
+}
+
+.sponman-sponsors--grid.sponman-sponsors--align-left .sponman-sponsor__media,
+.sponman-sponsors--grid.sponman-sponsors--align-left .sponman-sponsor--no-logo .sponman-sponsor__body {
+	justify-content: flex-start;
+}
+
+.sponman-sponsors--grid.sponman-sponsors--align-right .sponman-sponsor {
+	text-align: right;
+}
+
+.sponman-sponsors--grid.sponman-sponsors--align-right .sponman-sponsor__media,
+.sponman-sponsors--grid.sponman-sponsors--align-right .sponman-sponsor--no-logo .sponman-sponsor__body {
+	justify-content: flex-end;
+}
+
+.sponman-sponsors--grid .sponman-sponsor--no-logo .sponman-sponsor__body {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: var(--sponman-logo-height);
+	margin-top: 0;
+}
+
+/* Sponsor list */
+
+.sponman-sponsors--list .sponman-sponsors__items {
+	grid-template-columns: minmax(0, 1fr);
+}
+
+.sponman-sponsors--list .sponman-sponsor {
+	display: grid;
+	grid-template-columns: var(--sponman-list-logo-width) minmax(0, 1fr);
+	gap: var(--sponman-gap);
+	align-items: center;
+}
+
+.sponman-sponsors--list .sponman-sponsor--no-logo .sponman-sponsor__body {
+	grid-column: 2;
+}
+
+/* Fewer columns on smaller screens */
+
+@media (max-width: 900px) {
+
+	.sponman-sponsors--grid.sponman-sponsors--cols-4 .sponman-sponsors__items,
+	.sponman-sponsors--grid.sponman-sponsors--cols-5 .sponman-sponsors__items,
+	.sponman-sponsors--grid.sponman-sponsors--cols-6 .sponman-sponsors__items {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+
+	.sponman-sponsors--grid.sponman-sponsors--cols-7 .sponman-sponsors__items,
+	.sponman-sponsors--grid.sponman-sponsors--cols-8 .sponman-sponsors__items {
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+	}
+}
+
+/* Columns chosen per display for medium screens; must follow the automatic rules above. */
+
+@media (max-width: 900px) {
+
+	.sponman-sponsors--grid.sponman-sponsors--cols-custom .sponman-sponsors__items {
+		grid-template-columns: repeat(var(--sponman-cols-md), minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 600px) {
+
+	.sponman-sponsors--grid.sponman-sponsors--cols-3 .sponman-sponsors__items,
+	.sponman-sponsors--grid.sponman-sponsors--cols-4 .sponman-sponsors__items,
+	.sponman-sponsors--grid.sponman-sponsors--cols-5 .sponman-sponsors__items,
+	.sponman-sponsors--grid.sponman-sponsors--cols-6 .sponman-sponsors__items,
+	.sponman-sponsors--grid.sponman-sponsors--cols-7 .sponman-sponsors__items,
+	.sponman-sponsors--grid.sponman-sponsors--cols-8 .sponman-sponsors__items {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.sponman-sponsors--grid.sponman-sponsors--cols-custom .sponman-sponsors__items {
+		grid-template-columns: repeat(var(--sponman-cols-sm), minmax(0, 1fr));
+	}
+
+	.sponman-sponsors--list .sponman-sponsor {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 8px;
+	}
+
+	.sponman-sponsors--list .sponman-sponsor--no-logo .sponman-sponsor__body {
+		grid-column: 1;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.sponman-sponsor__link img.sponman-sponsor__logo {
+		transition: none;
+	}
+}
+
+/* Contact box of the organization: [sponsor_manager_contact] */
+
+.sponman-contact {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 24px;
+	align-items: center;
+	margin: 0 0 1.5em;
+}
+
+.sponman-contact__media {
+	flex: 0 0 auto;
+}
+
+.sponman-contact img.sponman-contact__logo {
+	display: block;
+	width: auto;
+	max-width: 180px;
+	height: auto;
+	max-height: 120px;
+	object-fit: contain;
+}
+
+.sponman-contact__body {
+	flex: 1 1 240px;
+	min-width: 0;
+}
+
+.sponman-contact__title {
+	margin: 0 0 0.4em;
+}
+
+.sponman-contact__text > :first-child {
+	margin-top: 0;
+}
+
+.sponman-contact__name {
+	margin: 0;
+	font-weight: 600;
+}
+
+.sponman-contact .sponman-contact__details {
+	margin: 0.4em 0 0;
+	padding: 0;
+	list-style: none;
+}
+
+.sponman-contact .sponman-contact__details li {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.sponman-contact__address {
+	margin: 0.2em 0 0;
+}
+
+.sponman-contact__action {
+	margin: 0.9em 0 0;
+}
+
+/* WordPress and the theme style .wp-element-button; these rules only apply where nothing else does. */
+:where(.sponman-contact__button) {
+	display: inline-block;
+	padding: 0.6em 1.2em;
+	border-radius: 4px;
+	background: #32373c;
+	color: #fff;
+	text-decoration: none;
+	line-height: 1.3;
+}

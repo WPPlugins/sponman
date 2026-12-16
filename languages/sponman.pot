@@ -1,0 +1,3003 @@
+# Translation template of SponMan – Sponsor Manager.
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SponMan – Sponsor Manager 0.9.10\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: sponman\n"
+
+#. translators: 1: number of applied database updates, 2: total number of database updates.
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "%1$d of %2$d applied"
+msgstr ""
+
+#. translators: 1: processed lines, 2: all lines
+#: templates/admin/import-progress.php
+msgid "%1$s of %2$s lines"
+msgstr ""
+
+#. translators: 1: column name, 2: value from the file
+#: src/Transfer/SponsorImporter.php
+msgid "%1$s: \"%2$s\" could not be created and is left out."
+msgstr ""
+
+#. translators: 1: column name, 2: value from the file
+#: src/Transfer/SponsorImporter.php
+msgid "%1$s: \"%2$s\" does not exist and is left out."
+msgstr ""
+
+#. translators: 1: column name, 2: value from the file
+#: src/Transfer/SponsorImporter.php
+msgid "%1$s: \"%2$s\" does not exist yet and will be created."
+msgstr ""
+
+#. translators: 1: column name, 2: value from the file
+#: src/Transfer/SponsorImporter.php
+msgid "%1$s: \"%2$s\" is not a date. Use 2026-03-31 or 31.03.2026."
+msgstr ""
+
+#. translators: 1: column name, 2: value from the file
+#: src/Transfer/SponsorImporter.php
+msgid "%1$s: \"%2$s\" is not a known value."
+msgstr ""
+
+#. translators: 1: column name, 2: value from the file
+#: src/Transfer/SponsorImporter.php
+msgid "%1$s: \"%2$s\" is not a whole number."
+msgstr ""
+
+#. translators: 1: column name, 2: value from the file
+#: src/Transfer/SponsorImporter.php
+msgid "%1$s: \"%2$s\" is not understood. Use yes or no."
+msgstr ""
+
+#. translators: %s: name of the display that was copied.
+#: src/Frontend/DisplayService.php
+msgid "%s (copy)"
+msgstr ""
+
+#. translators: %s: number of lines
+#: templates/admin/import-report.php
+msgid "%s further lines with remarks are not listed."
+msgstr ""
+
+#. translators: %s: number of users with this role.
+#: templates/admin/roles.php
+msgid "%s user"
+msgid_plural "%s users"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/admin/setup.php
+msgid "(exists)"
+msgstr ""
+
+#: templates/public/sponsors.php
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+#: templates/admin/display-form.php
+msgid "0 shows all matching sponsors."
+msgstr ""
+
+#: templates/admin/help.php
+msgid "A change is not visible on the website"
+msgstr ""
+
+#: src/Core/Plugin.php
+msgid "A database update failed. Your existing data was not changed. The update is retried automatically; you can also start it on the System status page."
+msgstr ""
+
+#: templates/admin/displays.php
+msgid "A display stores how sponsors are shown on the website: layout, selection and design. Insert its shortcode into a page; later changes here apply everywhere it is used."
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+msgid "A saved display brings its own layout and design. It is managed under Sponsor Manager, Displays."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php
+msgid "A saved display with its own design; create it under Displays and copy the shortcode from there."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php
+msgid "A single sponsor; the ID is shown in the sponsor list."
+msgstr ""
+
+#: templates/admin/import-map.php
+msgid "A sponsor counts as existing if its sponsor number matches, or its name if the file has no sponsor number."
+msgstr ""
+
+#: templates/admin/help.php
+msgid "A sponsor does not appear on the website"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+#: templates/admin/project-form.php
+msgid "Active"
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Active modules"
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Active plugins"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Active sponsors"
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Active theme"
+msgstr ""
+
+#: src/Admin/Pages/CategoriesPage.php
+#: templates/admin/category-form.php
+msgid "Add category"
+msgstr ""
+
+#: src/Admin/Pages/DisplaysPage.php
+#: templates/admin/display-form.php
+msgid "Add display"
+msgstr ""
+
+#: src/Admin/Pages/ProjectsPage.php
+#: templates/admin/project-form.php
+msgid "Add project or department"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php
+#: src/Admin/Pages/SponsorsPage.php
+#: templates/admin/sponsor-form.php
+msgid "Add sponsor"
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Add the sponsors with logo, website and description, or import an existing list as a CSV file."
+msgstr ""
+
+#: src/Security/Roles.php
+msgid "Add, change, archive and sort sponsors, categories, projects and departments."
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+#: templates/admin/import-report.php
+msgid "Added"
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+#: templates/admin/settings.php
+msgid "Address"
+msgstr ""
+
+#: templates/admin/sponsor-form.php
+msgid "Address and contact"
+msgstr ""
+
+#: templates/admin/roles.php
+msgid "Administrators always have all permissions. Editing and deleting include viewing the sponsors."
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Albania"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Alignment"
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+msgid "All"
+msgstr ""
+
+#: templates/admin/settings.php
+#: templates/admin/setup.php
+msgid "All amounts are recorded in this currency."
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+#: templates/admin/dashboard.php
+#: templates/admin/sponsor-order.php
+#: templates/admin/transfer.php
+msgid "All categories"
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+#: templates/admin/dashboard.php
+#: templates/admin/transfer.php
+msgid "All projects and departments"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php
+msgid "All sponsors"
+msgstr ""
+
+#: src/Admin/Pages/HelpPage.php
+msgid "All sponsors with contact data, logo, description, categories and projects. Only sponsors with the option \"Show on the website\" appear publicly. Archived sponsors are hidden everywhere and can be restored or deleted for good."
+msgstr ""
+
+#: templates/admin/transfer.php
+msgid "All statuses"
+msgstr ""
+
+#: src/Transfer/SponsorImporter.php
+msgid "Already exists and is left unchanged."
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+msgid "An address or an e-mail address. Empty uses the target from the settings; without any target there is no button."
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Andorra"
+msgstr ""
+
+#: templates/admin/system-status.php
+msgid "Another database update is running right now. Please try again in a few minutes."
+msgstr ""
+
+#: templates/admin/dashboard.php
+#: templates/admin/sponsor-order.php
+msgid "Apply"
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+msgid "Archive"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Archived"
+msgstr ""
+
+#: src/Admin/Pages/HelpPage.php
+msgid "Assign sponsors to a project, an event or a department and show only those on a page."
+msgstr ""
+
+#: src/Settings/Settings.php
+msgid "Association or federation"
+msgstr ""
+
+#. translators: 1: number of sponsors, 2: file size such as "2 MB"
+#: templates/admin/transfer.php
+msgid "At most %1$s sponsors and %2$s per file. Several categories or projects in one cell are separated by a vertical bar (|). Logos cannot be imported."
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Attributes can be combined. In the block editor, the block \"Sponsors\" offers the same without a shortcode."
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Australia"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Austria"
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Back"
+msgstr ""
+
+#: templates/admin/import-progress.php
+msgid "Back to Import / Export"
+msgstr ""
+
+#: templates/admin/display-form.php
+#: templates/admin/sponsor-form.php
+msgid "Back to list"
+msgstr ""
+
+#: templates/admin/import-report.php
+msgid "Back to the columns"
+msgstr ""
+
+#: templates/admin/sponsor-order.php
+msgid "Back to the sponsors"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Background"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Background color"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Background color behind each sponsor"
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+#: src/Frontend/ContactBox.php
+#: templates/admin/settings.php
+msgid "Become a sponsor"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Belgium"
+msgstr ""
+
+#: src/Setup/SampleData.php
+msgid "Bicycle shop and workshop in the town centre."
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Border"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Border around each sponsor"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Border color"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Border width"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Bosnia and Herzegovina"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Brazil"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Bulgaria"
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+msgid "Button"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "By category"
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "By default, deactivating or deleting the plugin keeps all data. This can be changed in the settings."
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "By project or department"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "By status"
+msgstr ""
+
+#. translators: %d: year
+#: templates/admin/dashboard.php
+msgid "By the date \"Sponsor since\"; without it, by the day the sponsor was created."
+msgstr ""
+
+#: templates/admin/transfer.php
+msgid "CSV file"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Canada"
+msgstr ""
+
+#: templates/admin/category-form.php
+#: templates/admin/import-map.php
+#: templates/admin/import-report.php
+#: templates/admin/project-form.php
+msgid "Cancel"
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+#: templates/admin/import-report.php
+msgid "Cannot be imported"
+msgstr ""
+
+#: src/Admin/Pages/CategoriesPage.php
+#: src/Admin/Pages/HelpPage.php
+#: src/Admin/Pages/SetupPage.php
+#: src/Admin/Pages/SystemStatusPage.php
+#: src/Admin/Tables/SponsorsTable.php
+#: src/Blocks/SponsorsBlock.php
+#: src/Transfer/SponsorFields.php
+#: templates/admin/dashboard.php
+#: templates/admin/display-form.php
+#: templates/admin/sponsor-form.php
+msgid "Categories"
+msgstr ""
+
+#: templates/admin/import-map.php
+msgid "Categories and projects that do not exist"
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Categories group the sponsors, for example by the size of their support. On the website they can be used as headings and filters."
+msgstr ""
+
+#: templates/admin/categories.php
+msgid "Categories group your sponsors, for example by sponsoring level. They are used to filter and arrange the sponsors on your website."
+msgstr ""
+
+#: templates/admin/category-form.php
+msgid "Categories with a lower number come first."
+msgstr ""
+
+#: templates/admin/dashboard.php
+#: templates/admin/display-form.php
+#: templates/admin/setup.php
+#: templates/admin/sponsor-order.php
+#: templates/admin/transfer.php
+msgid "Category"
+msgstr ""
+
+#: src/Admin/Pages/CategoriesPage.php
+msgid "Category deleted. The sponsors of this category were kept."
+msgstr ""
+
+#: src/Admin/Pages/CategoriesPage.php
+msgid "Category saved."
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Centered"
+msgstr ""
+
+#: templates/admin/sponsors.php
+msgid "Change order"
+msgstr ""
+
+#: templates/admin/import-map.php
+msgid "Check file"
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Check that \"Show on the website\" is ticked, that the sponsor is not archived and that the page does not filter by another category or project."
+msgstr ""
+
+#: templates/admin/transfer.php
+msgid "Check the result and start the import."
+msgstr ""
+
+#: templates/admin/import-progress.php
+msgid "Checking the file …"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "China"
+msgstr ""
+
+#: templates/admin/transfer.php
+msgid "Choose which column fills which field."
+msgstr ""
+
+#: src/Privacy/PrivacyTools.php
+#: src/Transfer/SponsorFields.php
+#: templates/admin/sponsor-form.php
+msgid "City"
+msgstr ""
+
+#: templates/admin/category-form.php
+msgid "Color"
+msgstr ""
+
+#: templates/admin/import-map.php
+msgid "Column in the file"
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+#: templates/admin/display-form.php
+#: templates/admin/setup.php
+msgid "Columns"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Columns on phones"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Columns on tablets"
+msgstr ""
+
+#: templates/admin/placeholder.php
+msgid "Coming soon"
+msgstr ""
+
+#: templates/admin/transfer.php
+msgid "Comma"
+msgstr ""
+
+#: src/Settings/Settings.php
+#: src/Sponsors/SponsorOptions.php
+msgid "Company"
+msgstr ""
+
+#: templates/admin/sponsor-form.php
+msgid "Company name or name of the sponsor."
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Contact box on the website"
+msgstr ""
+
+#: src/Frontend/Shortcodes.php
+msgid "Contact box with logo, name, address, e-mail, phone and website of the organization from the settings and a button to get in touch, for example below the sponsors. Also available as the block \"Sponsor contact\"."
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+msgid "Contact data"
+msgstr ""
+
+#. translators: %s: sponsor name
+#: src/Privacy/PrivacyTools.php
+msgid "Contact data and internal notes of the sponsor \"%s\" were removed. The sponsor itself was kept; please check whether more has to be deleted or legal retention periods apply."
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+msgid "Content"
+msgstr ""
+
+#: templates/admin/import-progress.php
+msgid "Continue"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Contracts, payments and advertising spaces are planned for a separate Pro version."
+msgstr ""
+
+#: templates/admin/display-form.php
+#: templates/admin/displays.php
+#: templates/admin/system-status.php
+msgid "Copied"
+msgstr ""
+
+#: templates/admin/displays.php
+msgid "Copy"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Copy created. Name, short name and settings can be changed here; the original is unchanged."
+msgstr ""
+
+#: templates/admin/system-status.php
+msgid "Copy report"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Copy shortcode"
+msgstr ""
+
+#: templates/admin/system-status.php
+msgid "Copy this text into a support request. It contains versions, technical settings and the number of records, but no sponsor data, no contact data and no keys."
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Corner radius"
+msgstr ""
+
+#: src/Privacy/PrivacyTools.php
+#: src/Transfer/SponsorFields.php
+#: templates/admin/sponsor-form.php
+msgid "Country"
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Create a draft page \"Our sponsors\" with the logo grid"
+msgstr ""
+
+#: src/Security/Roles.php
+msgid "Create and update sponsors from a CSV file."
+msgstr ""
+
+#: templates/admin/import-map.php
+msgid "Create categories and projects from the file that do not exist yet"
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Create categories, for example main sponsor, partner and supporter."
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Create sample data: three sponsors with logos, two categories, a project and a display"
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Create these categories:"
+msgstr ""
+
+#: src/Privacy/PrivacyTools.php
+msgid "Created"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Croatia"
+msgstr ""
+
+#: src/Settings/Settings.php
+msgid "Cultural organization"
+msgstr ""
+
+#: src/Admin/Pages/SetupPage.php
+msgid "Currency"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Cyprus"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Czechia"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php
+#: src/Admin/Pages/SetupPage.php
+msgid "Dashboard"
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Data"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Data removal"
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Database charset"
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Database server"
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+#: templates/admin/system-status.php
+msgid "Database update required"
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Database updates"
+msgstr ""
+
+#: templates/admin/roles.php
+msgid "Decide here which user role may do what in Sponsor Manager. The four Sponsor Manager roles give access to this plugin only, not to posts, pages or users. A role is given to a user in the user profile."
+msgstr ""
+
+#: src/Security/Roles.php
+msgid "Decide which sponsors appear on the website, and manage the displays."
+msgstr ""
+
+#: src/Admin/Pages/HelpPage.php
+msgid "Decides which user role may do what in the plugin. Four roles for sponsoring staff are included."
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Declined"
+msgstr ""
+
+#: src/Security/Roles.php
+#: templates/admin/categories.php
+#: templates/admin/displays.php
+#: templates/admin/projects.php
+msgid "Delete"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Delete all sponsor data when the plugin is deleted"
+msgstr ""
+
+#: src/Security/Roles.php
+msgid "Delete archived sponsors, categories, projects and departments for good."
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+msgid "Delete permanently"
+msgstr ""
+
+#: templates/admin/categories.php
+msgid "Delete this category? The sponsors of this category are kept."
+msgstr ""
+
+#: templates/admin/displays.php
+msgid "Delete this display? Pages that use its shortcode will no longer show sponsors there."
+msgstr ""
+
+#: templates/admin/projects.php
+msgid "Delete this entry? Its sponsors are kept."
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+msgid "Delete this sponsor permanently? This cannot be undone."
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Denmark"
+msgstr ""
+
+#: src/Sponsors/ProjectService.php
+msgid "Department"
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+#: src/Privacy/PrivacyTools.php
+#: src/Transfer/SponsorFields.php
+#: templates/admin/categories.php
+#: templates/admin/category-form.php
+#: templates/admin/display-form.php
+#: templates/admin/project-form.php
+#: templates/admin/projects.php
+msgid "Description"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Design"
+msgstr ""
+
+#: templates/admin/system-status.php
+msgid "Diagnostic report"
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Disabled in wp-config.php (a server cron job must call wp-cron.php)"
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+#: templates/admin/display-form.php
+msgid "Display"
+msgstr ""
+
+#: src/Admin/Pages/DisplaysPage.php
+msgid "Display deleted. Shortcodes that used it no longer show anything."
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Display saved."
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php
+#: src/Admin/Pages/DisplaysPage.php
+#: src/Admin/Pages/HelpPage.php
+#: src/Admin/Pages/SetupPage.php
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Displays"
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Does the plugin keep my data when it is deactivated?"
+msgstr ""
+
+#: src/Admin/Pages/SetupPage.php
+msgid "Done"
+msgstr ""
+
+#: templates/admin/transfer.php
+msgid "Download CSV file"
+msgstr ""
+
+#: src/Security/Roles.php
+msgid "Download all sponsors with their contact data as a CSV file."
+msgstr ""
+
+#: templates/admin/import-report.php
+msgid "Download these lines as CSV"
+msgstr ""
+
+#: templates/admin/transfer.php
+msgid "Downloads the sponsors as a CSV file for spreadsheet programs. Without a filter, all sponsors are exported, including archived ones."
+msgstr ""
+
+#: templates/admin/sponsor-order.php
+msgid "Drag the sponsors into the order in which displays sorted by position show them, or use the arrow buttons. Archived sponsors are not listed."
+msgstr ""
+
+#: templates/admin/displays.php
+msgid "Duplicate"
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+#: src/Privacy/PrivacyTools.php
+#: src/Transfer/SponsorFields.php
+#: templates/admin/settings.php
+#: templates/admin/setup.php
+#: templates/admin/sponsor-form.php
+#: templates/public/contact.php
+msgid "E-mail"
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+#: templates/admin/categories.php
+#: templates/admin/displays.php
+#: templates/admin/projects.php
+msgid "Edit"
+msgstr ""
+
+#: src/Admin/Pages/CategoriesPage.php
+msgid "Edit category"
+msgstr ""
+
+#: src/Admin/Pages/DisplaysPage.php
+msgid "Edit display"
+msgstr ""
+
+#: src/Admin/Pages/ProjectsPage.php
+msgid "Edit project or department"
+msgstr ""
+
+#: src/Admin/Pages/SponsorsPage.php
+msgid "Edit sponsor"
+msgstr ""
+
+#: src/Security/Roles.php
+msgid "Edit sponsors"
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Edit the new page \"Our sponsors\""
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Enabled"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Enlarge slightly"
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Enter a first sponsor, or leave the name empty to skip this. Further details and the logo are added in the sponsor form; an existing list can be imported as a CSV file."
+msgstr ""
+
+#: templates/admin/project-form.php
+msgid "Entries with a lower number come first."
+msgstr ""
+
+#: src/Admin/Pages/ProjectsPage.php
+msgid "Entry deleted. Its sponsors were kept."
+msgstr ""
+
+#: src/Admin/Pages/ProjectsPage.php
+msgid "Entry saved."
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Environment"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Estonia"
+msgstr ""
+
+#: src/Settings/Settings.php
+msgid "Event organizer"
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Every step can be skipped and everything can be changed later in the menu. Nothing is published on the website without your choice."
+msgstr ""
+
+#: templates/admin/import-map.php
+msgid "Examples from the file"
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Existing categories:"
+msgstr ""
+
+#: src/Security/Roles.php
+msgid "Export data"
+msgstr ""
+
+#: templates/admin/transfer.php
+msgid "Export sponsors"
+msgstr ""
+
+#: src/Admin/Pages/HelpPage.php
+msgid "Exports all sponsors as a CSV file for spreadsheets and imports sponsors from a CSV file. The import shows a check before anything is saved."
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Fade slightly"
+msgstr ""
+
+#: src/Setup/SampleData.php
+msgid "Family bakery that has supported us for many years."
+msgstr ""
+
+#: templates/admin/import-map.php
+msgid "Field"
+msgstr ""
+
+#: templates/admin/transfer.php
+msgid "Fields that can be imported"
+msgstr ""
+
+#: src/Security/Roles.php
+msgid "Figures and charts, the help page and the menu itself."
+msgstr ""
+
+#: src/Rest/RestApi.php
+msgid "Figures of the dashboard. Filters: year, category, project."
+msgstr ""
+
+#. translators: 1: file name, 2: number of sponsors
+#: templates/admin/import-map.php
+msgid "File %1$s with %2$s sponsors. Choose for each column of the file which field it fills. Columns that fit were assigned automatically."
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+msgid "Filter"
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+msgid "Filter by category"
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+msgid "Filter by project or department"
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Finish setup"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Finland"
+msgstr ""
+
+#: src/Privacy/PrivacyTools.php
+#: src/Transfer/SponsorFields.php
+#: templates/admin/sponsor-form.php
+msgid "First contact"
+msgstr ""
+
+#: src/Admin/Pages/SetupPage.php
+msgid "First sponsor"
+msgstr ""
+
+#: templates/admin/help.php
+msgid "First steps"
+msgstr ""
+
+#: templates/admin/help.php
+msgid "For developers"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "For screens up to 600 pixels wide. 0 chooses the number automatically."
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "For screens up to 900 pixels wide. 0 chooses the number automatically."
+msgstr ""
+
+#: templates/admin/help.php
+msgid "For support requests, please include the versions shown under System status."
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "For the logo grid. Small screens automatically show fewer columns."
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "For the sponsor list."
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Former"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "France"
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+msgid "From the settings, or the target below"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "General"
+msgstr ""
+
+#: templates/admin/sponsor-form.php
+msgid "General contact address. Not shown on the website."
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Germany"
+msgstr ""
+
+#: templates/admin/roles.php
+msgid "Give the four Sponsor Manager roles their default permissions again? Other roles are not changed."
+msgstr ""
+
+#: templates/admin/import-report.php
+msgid "Go to the sponsors"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Gray, in color on hover"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Greece"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Group by"
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+msgid "Group by category, with headings"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Group headings"
+msgstr ""
+
+#: src/Admin/Pages/HelpPage.php
+msgid "Group the sponsors, for example main sponsor and partner. On the website they serve as headings and filters."
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Group with headings"
+msgstr ""
+
+#: src/Frontend/Shortcodes.php
+msgid "Grouped by category, with headings."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php
+msgid "Grouped by project or department. Only names released for the website become headings."
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+msgid "Heading"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Heading 2"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Heading 3"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Heading 4"
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+msgid "Heading level"
+msgstr ""
+
+#: src/Admin/Pages/HelpPage.php
+msgid "Help"
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Hooks for own code: the filters sponman_public_sponsor_data and sponman_rest_public_enabled change or switch off the public routes; extensions add their modules on the action sponman_register_modules."
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Hover effect"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Hungary"
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+msgid "ID"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Iceland"
+msgstr ""
+
+#. translators: %s: number of sponsors
+#: templates/admin/import-report.php
+msgid "Import %s sponsors now"
+msgstr ""
+
+#: src/Admin/Pages/HelpPage.php
+#: src/Admin/Pages/SetupPage.php
+#: src/Admin/Pages/TransferPage.php
+msgid "Import / Export"
+msgstr ""
+
+#: templates/admin/import-report.php
+msgid "Import another file"
+msgstr ""
+
+#: src/Security/Roles.php
+msgid "Import data"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php
+#: templates/admin/transfer.php
+msgid "Import sponsors"
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+msgid "Import sponsors: assign columns"
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+msgid "Import sponsors: check"
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+msgid "Import sponsors: import"
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+msgid "Import sponsors: result"
+msgstr ""
+
+#: templates/admin/import-progress.php
+msgid "Importing sponsors …"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "In contact"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "In the block editor, the block \"Sponsors\" offers the same without a shortcode."
+msgstr ""
+
+#: templates/admin/projects.php
+#: templates/admin/sponsor-form.php
+msgid "Inactive"
+msgstr ""
+
+#: templates/admin/project-form.php
+msgid "Inactive entries are no longer offered for new assignments. Existing assignments and shortcodes keep working."
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "India"
+msgstr ""
+
+#: src/Transfer/SponsorFields.php
+#: templates/admin/sponsor-form.php
+msgid "Industry"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Inner spacing"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Insert one of these shortcodes into a page or post. Only sponsors with the option \"Show on the website\" appear."
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Insert the shortcode [sponsor_manager] or the block \"Sponsors\" into a page."
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Insert this shortcode into a page or post."
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Installed data version"
+msgstr ""
+
+#: templates/admin/sponsor-form.php
+msgid "Internal"
+msgstr ""
+
+#: templates/admin/project-form.php
+msgid "Internal note; it is not shown on the website."
+msgstr ""
+
+#: src/Privacy/PrivacyTools.php
+#: src/Transfer/SponsorFields.php
+#: templates/admin/sponsor-form.php
+msgid "Internal notes"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Ireland"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Italy"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Japan"
+msgstr ""
+
+#: templates/admin/project-form.php
+#: templates/admin/projects.php
+msgid "Kind"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Kosovo"
+msgstr ""
+
+#: templates/admin/import-progress.php
+msgid "Large files are checked step by step. Nothing is saved yet."
+msgstr ""
+
+#: templates/admin/transfer.php
+msgid "Large files are processed step by step with a progress bar."
+msgstr ""
+
+#: templates/admin/import-progress.php
+msgid "Large files need JavaScript. Please enable it or split the file into parts of at most 500 sponsors."
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Largest height of a logo; wide logos stay within their column."
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Latvia"
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+#: templates/admin/display-form.php
+#: templates/admin/displays.php
+msgid "Layout"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Layout and content"
+msgstr ""
+
+#: src/Admin/Pages/HelpPage.php
+msgid "Leads through the first steps and can create sample data. It can be run again at any time."
+msgstr ""
+
+#: templates/admin/import-map.php
+msgid "Leave unchanged and only add new sponsors"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Left"
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+#: templates/admin/import-report.php
+msgid "Left unchanged"
+msgstr ""
+
+#: src/Transfer/SponsorFields.php
+#: templates/admin/sponsor-form.php
+msgid "Legal form"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Liechtenstein"
+msgstr ""
+
+#: src/Transfer/SponsorImporter.php
+#: templates/admin/import-report.php
+msgid "Line"
+msgstr ""
+
+#: templates/admin/import-report.php
+msgid "Lines that cannot be imported are left out. They can be corrected in the file and imported later."
+msgstr ""
+
+#: templates/admin/import-report.php
+msgid "Lines with remarks"
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+#: templates/admin/display-form.php
+msgid "Link to the sponsor website"
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+#: templates/admin/display-form.php
+msgid "Links"
+msgstr ""
+
+#: src/Rest/RestApi.php
+msgid "List categories with their number of sponsors, or add one."
+msgstr ""
+
+#: src/Rest/RestApi.php
+msgid "List projects and departments with their number of sponsors, or add one. Filters: type, is_active."
+msgstr ""
+
+#: src/Rest/RestApi.php
+msgid "List saved displays, or add one."
+msgstr ""
+
+#: src/Rest/RestApi.php
+msgid "List sponsors with all fields, or add one."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php
+msgid "List with logo, name and description."
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Lithuania"
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+#: src/Blocks/ContactBlock.php
+#: templates/admin/sponsor-form.php
+msgid "Logo"
+msgstr ""
+
+#: src/Admin/Pages/SetupPage.php
+msgid "Logo and contact"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Logo and contact data of the organization appear on the website only where the block \"Sponsor contact\" or the shortcode [sponsor_manager_contact] is used."
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Logo and contact data of the organization appear on the website only where the shortcode [sponsor_manager_contact] is used."
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+#: templates/admin/display-form.php
+msgid "Logo grid"
+msgstr ""
+
+#: src/Frontend/Shortcodes.php
+msgid "Logo grid with all published sponsors."
+msgstr ""
+
+#. translators: %s: number of columns.
+#: templates/admin/displays.php
+msgid "Logo grid, columns: %s"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Logo height"
+msgstr ""
+
+#: templates/admin/settings.php
+#: templates/admin/setup.php
+msgid "Logo of the organization"
+msgstr ""
+
+#: src/Frontend/Shortcodes.php
+msgid "Logos without a link to the sponsor website."
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Luxembourg"
+msgstr ""
+
+#: templates/admin/settings.php
+#: templates/admin/setup.php
+msgid "Main currency"
+msgstr ""
+
+#: src/Admin/Pages/SetupPage.php
+msgid "Main sponsor"
+msgstr ""
+
+#: src/Setup/SampleData.php
+msgid "Main sponsor (sample)"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Malta"
+msgstr ""
+
+#: templates/admin/sponsor-form.php
+msgid "Manage categories"
+msgstr ""
+
+#: templates/admin/sponsor-form.php
+msgid "Manage projects and departments"
+msgstr ""
+
+#: src/Security/Roles.php
+msgid "Manage settings"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Manage sponsors, categories, projects and departments here and show the published sponsors on the website."
+msgstr ""
+
+#. Description of the plugin
+#: sponman.php
+msgid "Manage sponsors, sponsor categories and public sponsor displays directly in WordPress."
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+#: templates/admin/display-form.php
+msgid "Mark links as sponsored for search engines (rel=\"sponsored\")"
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+#: templates/admin/display-form.php
+msgid "Maximum number"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Moldova"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Monaco"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Montenegro"
+msgstr ""
+
+#. translators: %s: sponsor name.
+#: templates/admin/sponsor-order.php
+msgid "Move %s down"
+msgstr ""
+
+#. translators: %s: sponsor name.
+#: templates/admin/sponsor-order.php
+msgid "Move %s up"
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Multisite"
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+#: src/Blocks/ContactBlock.php
+#: src/Blocks/SponsorsBlock.php
+#: src/Privacy/PrivacyTools.php
+#: src/Transfer/SponsorFields.php
+#: templates/admin/categories.php
+#: templates/admin/category-form.php
+#: templates/admin/display-form.php
+#: templates/admin/displays.php
+#: templates/admin/project-form.php
+#: templates/admin/projects.php
+#: templates/admin/setup.php
+#: templates/admin/sponsor-form.php
+msgid "Name"
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+#: templates/admin/display-form.php
+msgid "Name below the logo (the list always shows the name)"
+msgstr ""
+
+#: templates/admin/settings.php
+#: templates/admin/setup.php
+msgid "Name of the organization"
+msgstr ""
+
+#: templates/admin/projects.php
+msgid "Name public"
+msgstr ""
+
+#: src/Rest/RestApi.php
+msgid "Name, logo and contact data of the organization from the settings. Needs the permission to change the settings."
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Names"
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Names, colours and order can be changed under Categories, and further categories added."
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Negotiating"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Netherlands"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "New Zealand"
+msgstr ""
+
+#. translators: %d: year
+#: templates/admin/dashboard.php
+msgid "New in %d"
+msgstr ""
+
+#. translators: %d: year
+#: templates/admin/dashboard.php
+msgid "New sponsors in %d"
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+#: src/Transfer/SponsorExporter.php
+#: src/Transfer/SponsorImporter.php
+msgid "No"
+msgstr ""
+
+#: templates/admin/categories.php
+msgid "No categories yet"
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "No category"
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+msgid "No contact data to show yet. Enter it under Sponsor Manager, Settings."
+msgstr ""
+
+#: templates/admin/displays.php
+msgid "No displays yet"
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+msgid "No file was uploaded. Please choose a CSV file."
+msgstr ""
+
+#: templates/admin/projects.php
+msgid "No projects or departments yet"
+msgstr ""
+
+#: src/Admin/DisplayPreview.php
+#: src/Blocks/SponsorsBlock.php
+#: templates/admin/display-form.php
+msgid "No published sponsors match these settings."
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "No sponsors assigned."
+msgstr ""
+
+#: templates/admin/sponsor-order.php
+msgid "No sponsors found."
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+msgid "No sponsors match your search."
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+msgid "No sponsors yet. Add your first sponsor with the button above."
+msgstr ""
+
+#: src/Settings/Settings.php
+msgid "Non-profit organization"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "None"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "North Macedonia"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Norway"
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+#: templates/admin/import-report.php
+msgid "Not imported"
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+msgid "Not published"
+msgstr ""
+
+#: src/Transfer/SponsorImporter.php
+msgid "Not published: publishing sponsors requires an additional permission."
+msgstr ""
+
+#: templates/admin/import-report.php
+msgid "Nothing has been saved yet. This is what the import would do:"
+msgstr ""
+
+#: src/Admin/Pages/SponsorsPage.php
+msgid "Nothing was changed. Only archived sponsors can be restored or deleted."
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+msgid "Number"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Number of sponsors"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Off by default: deactivating or deleting the plugin keeps all data. If you switch this on, deleting the plugin permanently removes all sponsors, categories, displays and settings. This cannot be undone."
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Offer made"
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+msgid "On website"
+msgstr ""
+
+#: src/Rest/RestApi.php
+msgid "One published sponsor with its public fields. Open to everyone."
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Only name, logo, description and website of published sponsors. Address, phone, e-mail and internal notes are never shown on the website."
+msgstr ""
+
+#: templates/admin/project-form.php
+msgid "Only needed for displays grouped by project or department. Without it, the name stays internal."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php
+msgid "Only one category; use the short name of the category. Several are separated by commas."
+msgstr ""
+
+#: templates/admin/sponsor-form.php
+msgid "Only published sponsors appear in the public sponsor displays. Archived sponsors are never shown."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php
+msgid "Only sponsors of one project or department; use its short name."
+msgstr ""
+
+#: src/Privacy/PrivacyTools.php
+msgid "Only the data that we publish on purpose is shown on the website: name, logo, description and website of a sponsor. Contact data and internal notes are never shown publicly."
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Only the routes below \"public\" are open to everyone, and they return nothing but name, logo, description, website and categories of published sponsors. All other routes need a signed-in user with the matching permission, for example with an application password from the user profile. An OPTIONS request to a route lists its fields."
+msgstr ""
+
+#: templates/admin/sponsor-order.php
+msgid "Only the sponsors of this category change places; all others keep their position in between."
+msgstr ""
+
+#: templates/admin/roles.php
+msgid "Only users who may change the roles of other users can change these permissions."
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Only with a border."
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+#: templates/admin/display-form.php
+msgid "Open links in a new tab"
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Open the privacy tools"
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+msgid "Open the settings"
+msgstr ""
+
+#: templates/admin/roles.php
+msgid "Open the user list"
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Optional: save your own design under Displays and use it on several pages."
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+#: templates/admin/settings.php
+msgid "Or another target"
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+#: templates/admin/categories.php
+#: templates/admin/category-form.php
+#: templates/admin/project-form.php
+#: templates/admin/projects.php
+msgid "Order"
+msgstr ""
+
+#: src/Admin/Pages/SponsorsPage.php
+msgid "Order of the sponsors"
+msgstr ""
+
+#: templates/admin/sponsor-order.php
+msgid "Order on the website"
+msgstr ""
+
+#: templates/admin/sponsor-order.php
+msgid "Order saved."
+msgstr ""
+
+#: src/Admin/Pages/SetupPage.php
+#: src/Sponsors/SponsorOptions.php
+#: templates/admin/settings.php
+msgid "Organization"
+msgstr ""
+
+#: src/Admin/Pages/HelpPage.php
+msgid "Organization, currency and what happens to the data when the plugin is deleted."
+msgstr ""
+
+#: src/Settings/Settings.php
+msgid "Other"
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Other programs can read and change the data through the REST API of WordPress. All routes start with this address:"
+msgstr ""
+
+#: src/Admin/Pages/SetupPage.php
+msgid "Our sponsors"
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "PHP extensions"
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "PHP memory limit"
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "PHP version"
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+#: templates/admin/settings.php
+msgid "Page of the button"
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Parent theme"
+msgstr ""
+
+#: src/Admin/Pages/SetupPage.php
+msgid "Partner"
+msgstr ""
+
+#: src/Setup/SampleData.php
+msgid "Partner (sample)"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Paused"
+msgstr ""
+
+#: templates/admin/system-status.php
+msgid "Pending database updates:"
+msgstr ""
+
+#: templates/admin/roles.php
+msgid "Permission"
+msgstr ""
+
+#: src/Admin/Pages/RolesPage.php
+msgid "Permissions saved."
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+#: src/Privacy/PrivacyTools.php
+#: src/Transfer/SponsorFields.php
+#: templates/admin/settings.php
+#: templates/admin/setup.php
+#: templates/admin/sponsor-form.php
+#: templates/public/contact.php
+msgid "Phone"
+msgstr ""
+
+#. translators: %s: number of rows
+#: src/Admin/Pages/TransferPage.php
+msgid "Please assign a column to the name or to the sponsor number."
+msgstr ""
+
+#: src/Frontend/DisplayService.php
+#: src/Sponsors/CategoryService.php
+#: src/Sponsors/ProjectService.php
+msgid "Please enter a name."
+msgstr ""
+
+#: src/Frontend/DisplayService.php
+#: src/Sponsors/CategoryService.php
+#: src/Sponsors/ProjectService.php
+msgid "Please enter a short name using letters or digits."
+msgstr ""
+
+#: src/Sponsors/SponsorService.php
+msgid "Please enter a valid date."
+msgstr ""
+
+#: src/Sponsors/SponsorService.php
+msgid "Please enter a valid e-mail address."
+msgstr ""
+
+#: src/Sponsors/SponsorService.php
+msgid "Please enter a valid web address, for example https://www.example.com."
+msgstr ""
+
+#: src/Sponsors/SponsorService.php
+msgid "Please enter the name of the sponsor."
+msgstr ""
+
+#: templates/admin/import-progress.php
+msgid "Please keep this page open until the import is finished."
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+msgid "Please upload a CSV file (ending in .csv or .txt). Spreadsheet files must first be saved as CSV."
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Plugin"
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Plugin version"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Poland"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Portugal"
+msgstr ""
+
+#: src/Transfer/SponsorFields.php
+#: templates/admin/sponsor-form.php
+msgid "Position"
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+#: templates/admin/display-form.php
+msgid "Position of the sponsor"
+msgstr ""
+
+#: src/Privacy/PrivacyTools.php
+#: src/Transfer/SponsorFields.php
+#: templates/admin/sponsor-form.php
+msgid "Postal code"
+msgstr ""
+
+#: src/Admin/Pages/SetupPage.php
+msgid "Premium partner"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Preview"
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Privacy"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Private individual"
+msgstr ""
+
+#: src/Sponsors/ProjectService.php
+msgid "Project"
+msgstr ""
+
+#: templates/admin/dashboard.php
+#: templates/admin/transfer.php
+msgid "Project or department"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Project or department (only those released for the website)"
+msgstr ""
+
+#: src/Admin/Pages/HelpPage.php
+#: src/Admin/Pages/ProjectsPage.php
+#: src/Admin/Pages/SystemStatusPage.php
+#: src/Blocks/SponsorsBlock.php
+#: src/Transfer/SponsorFields.php
+#: templates/admin/display-form.php
+#: templates/admin/sponsor-form.php
+msgid "Projects & departments"
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+msgid "Projects and departments"
+msgstr ""
+
+#: templates/admin/projects.php
+msgid "Projects and departments show what a sponsor supports, for example an event, a team or a building project. Sponsors are assigned in the sponsor form; on the website, sponsors can be shown per project or department."
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Prospect"
+msgstr ""
+
+#: templates/admin/sponsor-form.php
+msgid "Public description"
+msgstr ""
+
+#: src/Settings/Settings.php
+msgid "Public institution"
+msgstr ""
+
+#: src/Security/Roles.php
+msgid "Publish on the website"
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+#: templates/admin/sponsor-order.php
+msgid "Published"
+msgstr ""
+
+#. translators: %d: year
+#: templates/admin/dashboard.php
+msgid "Published on website"
+msgstr ""
+
+#: src/Rest/RestApi.php
+msgid "Published sponsors with their public fields. Open to everyone. Filters: category, project, orderby, limit."
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Questions and answers"
+msgstr ""
+
+#: src/Rest/RestApi.php
+msgid "Read the order of the sponsors on the website, or save a new one (ids, optionally within one category)."
+msgstr ""
+
+#: src/Rest/RestApi.php
+msgid "Read, change or archive one sponsor; DELETE with force=true deletes it for good."
+msgstr ""
+
+#: src/Rest/RestApi.php
+msgid "Read, change or delete one category."
+msgstr ""
+
+#: src/Rest/RestApi.php
+msgid "Read, change or delete one project or department."
+msgstr ""
+
+#: src/Rest/RestApi.php
+msgid "Read, change or delete one saved display."
+msgstr ""
+
+#: templates/admin/transfer.php
+msgid "Reads sponsors from a CSV file, for example from an existing spreadsheet. Nothing is saved until the file has been checked in the last step."
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Recently added"
+msgstr ""
+
+#: src/Setup/SampleData.php
+msgid "Regional bank and partner of our youth work."
+msgstr ""
+
+#: src/Transfer/SponsorImporter.php
+#: templates/admin/import-report.php
+msgid "Remarks"
+msgstr ""
+
+#: templates/admin/settings.php
+#: templates/admin/setup.php
+#: templates/admin/sponsor-form.php
+msgid "Remove logo"
+msgstr ""
+
+#. translators: 1: number of sample sponsors, 2: categories, 3: projects, 4: displays, 5: logos
+#: src/Admin/SetupNotice.php
+#: templates/admin/setup.php
+msgid "Remove sample data"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Reset"
+msgstr ""
+
+#: src/Privacy/PrivacyTools.php
+msgid "Responsible"
+msgstr ""
+
+#: templates/admin/sponsor-form.php
+msgid "Responsible person"
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+msgid "Restore"
+msgstr ""
+
+#: templates/admin/roles.php
+msgid "Restore defaults of the Sponsor Manager roles"
+msgstr ""
+
+#: src/Transfer/SponsorImporter.php
+#: templates/admin/import-report.php
+msgid "Result"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Right"
+msgstr ""
+
+#: src/Admin/Pages/HelpPage.php
+#: src/Admin/Pages/RolesPage.php
+msgid "Roles & permissions"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Romania"
+msgstr ""
+
+#: templates/admin/system-status.php
+msgid "Run database update now"
+msgstr ""
+
+#. translators: %d: line number
+#: src/Transfer/SponsorImporter.php
+msgid "Same sponsor as in line %d of this file."
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Sample data"
+msgstr ""
+
+#: src/Admin/SetupNotice.php
+msgid "Sample data from the setup assistant is present. Sample sponsors appear on the website like real sponsors."
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Sample data is already present. It can be removed in the last step."
+msgstr ""
+
+#: src/Setup/SampleData.php
+msgid "Sample display"
+msgstr ""
+
+#: src/Setup/SampleData.php
+msgid "Sample project created by the setup assistant."
+msgstr ""
+
+#: src/Setup/SampleData.php
+msgid "Sample record created by the setup assistant."
+msgstr ""
+
+#: src/Setup/SampleData.php
+msgid "Sample sponsor: Becker Cycles"
+msgstr ""
+
+#: src/Setup/SampleData.php
+msgid "Sample sponsor: Miller Bakery"
+msgstr ""
+
+#: src/Setup/SampleData.php
+msgid "Sample sponsor: Town Savings Bank"
+msgstr ""
+
+#. translators: 1: number of sample sponsors, 2: categories, 3: projects, 4: displays, 5: logos
+#: templates/admin/setup.php
+msgid "Sample sponsors: %1$d, sample categories: %2$d, sample projects: %3$d, sample displays: %4$d, sample logos: %5$d. Removing them deletes only these records and logos, including changes made to them. Your own data is kept."
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "San Marino"
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Save and continue"
+msgstr ""
+
+#: templates/admin/category-form.php
+#: templates/admin/display-form.php
+#: templates/admin/project-form.php
+#: templates/admin/sponsor-form.php
+msgid "Save changes"
+msgstr ""
+
+#: templates/admin/sponsor-order.php
+msgid "Save order"
+msgstr ""
+
+#: templates/admin/roles.php
+msgid "Save permissions"
+msgstr ""
+
+#: src/Admin/Pages/HelpPage.php
+msgid "Saved designs with their own selection, layout and colours. Each display has a shortcode and can be chosen in the block."
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+msgid "Saved display"
+msgstr ""
+
+#: src/Settings/Settings.php
+msgid "School or educational institution"
+msgstr ""
+
+#: templates/admin/sponsors.php
+msgid "Search sponsors"
+msgstr ""
+
+#. translators: %s: sponsor name.
+#: src/Admin/Tables/SponsorsTable.php
+msgid "Select %s"
+msgstr ""
+
+#: templates/admin/settings.php
+#: templates/admin/setup.php
+#: templates/admin/sponsor-form.php
+msgid "Select logo"
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+msgid "Selection"
+msgstr ""
+
+#: templates/admin/transfer.php
+msgid "Semicolon (usual for German spreadsheet programs)"
+msgstr ""
+
+#: templates/admin/transfer.php
+msgid "Separator"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Serbia"
+msgstr ""
+
+#: src/Admin/Pages/HelpPage.php
+#: src/Admin/Pages/SettingsPage.php
+#: src/Admin/Pages/SetupPage.php
+msgid "Settings"
+msgstr ""
+
+#: src/Security/Roles.php
+msgid "Settings, setup, system status and database updates."
+msgstr ""
+
+#: src/Admin/Pages/HelpPage.php
+#: src/Admin/Pages/SetupPage.php
+msgid "Setup"
+msgstr ""
+
+#: src/Admin/Pages/SetupPage.php
+msgid "Setup assistant"
+msgstr ""
+
+#: src/Transfer/SponsorImporter.php
+msgid "Several sponsors have this name. Add the sponsor number to the file to say which one is meant."
+msgstr ""
+
+#: templates/admin/categories.php
+#: templates/admin/category-form.php
+#: templates/admin/display-form.php
+#: templates/admin/project-form.php
+#: templates/admin/projects.php
+msgid "Short name"
+msgstr ""
+
+#: templates/admin/display-form.php
+#: templates/admin/displays.php
+msgid "Shortcode"
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Shortcodes"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Show"
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+msgid "Show a heading"
+msgstr ""
+
+#: src/Transfer/SponsorFields.php
+#: templates/admin/setup.php
+#: templates/admin/sponsor-form.php
+msgid "Show on the website"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Show sponsors on the website"
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+msgid "Show the button"
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Show the name below each logo"
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+msgid "Shows logo and contact data of the organization, with a button to get in touch."
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+msgid "Shows sponsors as a logo grid or list."
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Site language"
+msgstr ""
+
+#: src/Admin/SetupNotice.php
+msgid "Skip setup"
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Skip the whole setup"
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Skip this step"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Slovakia"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Slovenia"
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+#: templates/admin/display-form.php
+msgid "Sort by"
+msgstr ""
+
+#: src/Frontend/Shortcodes.php
+msgid "Sorted by name instead of position, at most eight sponsors."
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "South Africa"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Space between the box and its content. Only with a background color or a border."
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Spacing"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Spain"
+msgstr ""
+
+#. Name of the plugin
+#: sponman.php
+msgid "SponMan – Sponsor Manager"
+msgstr ""
+
+#: src/Transfer/SponsorImporter.php
+#: templates/admin/import-report.php
+#: templates/admin/sponsor-form.php
+msgid "Sponsor"
+msgstr ""
+
+#: src/Privacy/PrivacyTools.php
+msgid "Sponsor Manager"
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Sponsor Manager is developed by WP-in. Further information and contact:"
+msgstr ""
+
+#: sponman.php
+msgid "Sponsor Manager is incomplete: the autoloader is missing. Please reinstall the plugin."
+msgstr ""
+
+#. translators: 1: required PHP version, 2: installed PHP version.
+#: sponman.php
+msgid "Sponsor Manager requires PHP %1$s or newer. This site runs PHP %2$s."
+msgstr ""
+
+#. translators: 1: required WordPress version, 2: installed WordPress version.
+#: sponman.php
+msgid "Sponsor Manager requires WordPress %1$s or newer. This site runs WordPress %2$s."
+msgstr ""
+
+#: src/Core/Plugin.php
+msgid "Sponsor Manager:"
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+msgid "Sponsor contact"
+msgstr ""
+
+#: src/Privacy/PrivacyTools.php
+msgid "Sponsor data is kept for the duration of the sponsorship and as long as legal retention periods require. On request we export the data stored for an e-mail address or remove the contact data."
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Sponsor data stays on this website. The plugin supports the privacy tools of WordPress: data stored for an e-mail address can be exported, and an erasure request removes contact data and internal notes while the sponsor itself is kept. A suggested text for the privacy policy is offered in the privacy policy guide of WordPress."
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+#: templates/admin/display-form.php
+#: templates/admin/displays.php
+msgid "Sponsor list"
+msgstr ""
+
+#: src/Security/Roles.php
+msgid "Sponsor list with contact data and internal notes, categories, projects and departments."
+msgstr ""
+
+#: src/Privacy/PrivacyTools.php
+#: src/Transfer/SponsorFields.php
+#: templates/admin/sponsor-form.php
+msgid "Sponsor number"
+msgstr ""
+
+#: src/Privacy/PrivacyTools.php
+msgid "Sponsor records that contain this e-mail address."
+msgstr ""
+
+#: templates/admin/sponsor-form.php
+msgid "Sponsor saved."
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+#: src/Privacy/PrivacyTools.php
+#: src/Transfer/SponsorFields.php
+#: templates/admin/sponsor-form.php
+msgid "Sponsor since"
+msgstr ""
+
+#: src/Security/Roles.php
+msgid "Sponsoring finance"
+msgstr ""
+
+#: src/Security/Roles.php
+msgid "Sponsoring manager"
+msgstr ""
+
+#: src/Security/Roles.php
+msgid "Sponsoring read-only"
+msgstr ""
+
+#: src/Security/Roles.php
+msgid "Sponsoring staff"
+msgstr ""
+
+#: src/Admin/Pages/HelpPage.php
+#: src/Admin/Pages/SetupPage.php
+#: src/Admin/Pages/SponsorsPage.php
+#: src/Admin/Pages/SystemStatusPage.php
+#: src/Blocks/SponsorsBlock.php
+#: src/Privacy/PrivacyTools.php
+#: templates/admin/categories.php
+#: templates/admin/dashboard.php
+#: templates/admin/projects.php
+msgid "Sponsors"
+msgstr ""
+
+#. translators: %s: number of sponsors.
+#: src/Admin/Pages/SponsorsPage.php
+msgid "Sponsors archived: %s. They are no longer shown on the website."
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Sponsors at the end of each year. Archived sponsors are not counted."
+msgstr ""
+
+#: templates/admin/displays.php
+msgid "Sponsors can also be shown without a saved display, using the shortcodes listed on the dashboard."
+msgstr ""
+
+#: src/Admin/Pages/SponsorsPage.php
+msgid "Sponsors per page"
+msgstr ""
+
+#. translators: %s: number of sponsors.
+#: src/Admin/Pages/SponsorsPage.php
+msgid "Sponsors permanently deleted: %s."
+msgstr ""
+
+#. translators: %s: number of sponsors.
+#: src/Admin/Pages/SponsorsPage.php
+msgid "Sponsors restored as active: %s. They are not published yet."
+msgstr ""
+
+#: templates/admin/import-map.php
+msgid "Sponsors that already exist"
+msgstr ""
+
+#: templates/admin/sponsor-form.php
+msgid "Sponsors with a lower number come first in public displays."
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Sponsors with the option \"Show on the website\" appear wherever the shortcode [sponsor_manager] or the block \"Sponsors\" is inserted. Under Displays, designs can be saved and reused."
+msgstr ""
+
+#: src/Settings/Settings.php
+msgid "Sports club"
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Start"
+msgstr ""
+
+#: src/Admin/SetupNotice.php
+msgid "Start setup"
+msgstr ""
+
+#: src/Admin/Tables/SponsorsTable.php
+#: src/Transfer/SponsorFields.php
+#: templates/admin/project-form.php
+#: templates/admin/sponsor-form.php
+#: templates/admin/transfer.php
+msgid "Status"
+msgstr ""
+
+#. translators: 1: number of the step, 2: number of steps, 3: title of the step
+#: templates/admin/setup.php
+msgid "Step %1$d of %2$d: %3$s"
+msgstr ""
+
+#: src/Privacy/PrivacyTools.php
+msgid "Street"
+msgstr ""
+
+#: src/Transfer/SponsorFields.php
+#: templates/admin/sponsor-form.php
+msgid "Street and number"
+msgstr ""
+
+#: src/Privacy/PrivacyTools.php
+msgid "Suggested text. Please adapt it to the way sponsor data is actually used."
+msgstr ""
+
+#: src/Setup/SampleData.php
+msgid "Summer festival (sample)"
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Support"
+msgstr ""
+
+#: src/Admin/Pages/SetupPage.php
+msgid "Supporter"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Sweden"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Switzerland"
+msgstr ""
+
+#: src/Admin/Pages/HelpPage.php
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "System status"
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Table is missing"
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Table prefix"
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+msgid "Text above the contact data"
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+#: templates/admin/settings.php
+msgid "Text of the button"
+msgstr ""
+
+#: src/Admin/Pages/RolesPage.php
+msgid "The Sponsor Manager roles have their default permissions again."
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "The basic setup is complete. These pages are the next stops:"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "The button of the contact box leads to this page, for example the contact page. The link stays correct when the page gets a new address. A page that is not published gives no button."
+msgstr ""
+
+#: src/Sponsors/CategoryService.php
+msgid "The category could not be saved. Please try again."
+msgstr ""
+
+#: templates/admin/category-form.php
+msgid "The category was not saved:"
+msgstr ""
+
+#: src/Blocks/ContactBlock.php
+msgid "The contact data comes from Sponsor Manager, Settings. Empty fields are left out."
+msgstr ""
+
+#. translators: %s: sponsor name
+#: src/Privacy/PrivacyTools.php
+msgid "The contact data of the sponsor \"%s\" was kept."
+msgstr ""
+
+#: src/Privacy/PrivacyTools.php
+msgid "The data is stored on this website only. The plugin does not send it to third parties and does not load external scripts, fonts or trackers."
+msgstr ""
+
+#: templates/admin/system-status.php
+msgid "The database is up to date."
+msgstr ""
+
+#: templates/admin/system-status.php
+msgid "The database update failed. Details are shown below."
+msgstr ""
+
+#: src/Frontend/DisplayService.php
+msgid "The display could not be saved. Please try again."
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "The display was not saved:"
+msgstr ""
+
+#: src/Rest/RestCollection.php
+msgid "The entry could not be deleted."
+msgstr ""
+
+#: src/Rest/RestCollection.php
+msgid "The entry could not be saved. Please check the values."
+msgstr ""
+
+#: src/Sponsors/ProjectService.php
+msgid "The entry could not be saved. Please try again."
+msgstr ""
+
+#: templates/admin/project-form.php
+msgid "The entry was not saved:"
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+msgid "The file contains column headings but no sponsors."
+msgstr ""
+
+#: templates/admin/transfer.php
+msgid "The file contains internal data such as notes and contact details. Store and share it with care."
+msgstr ""
+
+#. translators: %s: number of rows
+#: src/Admin/Pages/TransferPage.php
+msgid "The file has more than %s sponsors. Please split it into several files."
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+msgid "The file has too many columns."
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+msgid "The file is empty."
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+msgid "The file is too large."
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+msgid "The first line of the file must contain the column headings."
+msgstr ""
+
+#: templates/admin/import-report.php
+msgid "The import is finished."
+msgstr ""
+
+#. translators: %s: date and time of the failed attempt.
+#: templates/admin/system-status.php
+msgid "The last attempt on %s failed:"
+msgstr ""
+
+#: templates/admin/sponsor-form.php
+msgid "The logo on your website links to this address."
+msgstr ""
+
+#: templates/admin/help.php
+msgid "The menu at a glance"
+msgstr ""
+
+#: templates/admin/project-form.php
+msgid "The name may appear as a heading on the website"
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "The page is saved as a draft and is only visible to visitors after it was published."
+msgstr ""
+
+#: templates/admin/help.php
+msgid "The plugin renews its own cache after every change and asks common cache plugins to clear theirs. If the old page still appears, clear the cache of the cache plugin, of the hosting provider or of the CDN by hand, and reload the page in the browser."
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "The preview updates while you change the settings. Fonts and colors on the website come from your theme and can differ."
+msgstr ""
+
+#: src/Admin/Pages/SetupPage.php
+msgid "The sample data was removed."
+msgstr ""
+
+#: src/Sponsors/SponsorService.php
+msgid "The selected logo is not an image from the media library."
+msgstr ""
+
+#: templates/admin/import-progress.php
+msgid "The server did not answer. Lines that are already processed are kept."
+msgstr ""
+
+#: src/Admin/SetupNotice.php
+msgid "The setup assistant leads through the first steps: organization, categories, the first sponsor and the display on the website. Every step can be skipped."
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "The setup was already finished. Running it again keeps all existing data."
+msgstr ""
+
+#: src/Rest/RestApi.php
+msgid "The sponsor could not be deleted."
+msgstr ""
+
+#: src/Admin/Pages/SetupPage.php
+msgid "The sponsor could not be saved. Please check the name and the website address."
+msgstr ""
+
+#: src/Rest/RestApi.php
+msgid "The sponsor could not be saved. Please check the values."
+msgstr ""
+
+#: src/Sponsors/SponsorService.php
+#: src/Transfer/SponsorImporter.php
+msgid "The sponsor could not be saved. Please try again."
+msgstr ""
+
+#: templates/admin/sponsor-form.php
+msgid "The sponsor was not saved:"
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+#: templates/admin/import-progress.php
+msgid "The uploaded file is no longer available. Please upload it again."
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Theme and plugins"
+msgstr ""
+
+#: templates/admin/sponsor-order.php
+msgid "There are more than 1,000 sponsors. Their order cannot be changed by dragging; please use the field \"Position\" in the form of each sponsor."
+msgstr ""
+
+#: templates/admin/display-form.php
+#: templates/admin/sponsor-form.php
+msgid "There are no categories yet."
+msgstr ""
+
+#: templates/admin/sponsor-form.php
+msgid "There are no projects or departments yet."
+msgstr ""
+
+#: src/Rest/RestApi.php
+msgid "There are too many sponsors to put them in order at once."
+msgstr ""
+
+#: templates/admin/sponsor-form.php
+msgid "These details are never shown on the website."
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "They are clearly named as samples and appear on the website like real sponsors, so the display can be tried out. They can be removed again with one click in the last step, without touching your own data."
+msgstr ""
+
+#: templates/admin/placeholder.php
+msgid "This area will be available in one of the next versions."
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "This assistant leads through the basic setup in a few minutes: your organization, the sponsor categories, a first sponsor and the display on the website."
+msgstr ""
+
+#: src/Admin/Pages/CategoriesPage.php
+msgid "This category no longer exists."
+msgstr ""
+
+#: src/Admin/Pages/DisplaysPage.php
+msgid "This display no longer exists."
+msgstr ""
+
+#: src/Admin/Pages/ProjectsPage.php
+#: src/Rest/RestApi.php
+#: src/Rest/RestCollection.php
+msgid "This entry no longer exists."
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+msgid "This is not a text file. Spreadsheet files must first be saved as CSV."
+msgstr ""
+
+#: src/Sponsors/CategoryService.php
+msgid "This short name is already used by another category."
+msgstr ""
+
+#: src/Frontend/DisplayService.php
+msgid "This short name is already used by another display."
+msgstr ""
+
+#: src/Sponsors/ProjectService.php
+msgid "This short name is already used by another project or department."
+msgstr ""
+
+#: src/Admin/Pages/SponsorsPage.php
+#: src/Rest/RestApi.php
+#: src/Sponsors/SponsorService.php
+msgid "This sponsor no longer exists."
+msgstr ""
+
+#: src/Sponsors/SponsorService.php
+msgid "This sponsor number is already used by another sponsor."
+msgstr ""
+
+#: templates/admin/sponsor-form.php
+msgid "This text can be shown on your website together with the logo."
+msgstr ""
+
+#: src/Privacy/PrivacyTools.php
+msgid "This website manages its sponsors with the plugin Sponsor Manager. For each sponsor, the following data can be stored in the database of this website: name, address, phone number, e-mail address, website, logo, description, internal notes and the member of our team who is responsible."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php
+msgid "Three columns, with the name below each logo."
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Tick \"Show on the website\" for every sponsor that may appear publicly."
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "Time zone"
+msgstr ""
+
+#: templates/admin/transfer.php
+msgid "Tip: export first to get a file with all column headings."
+msgstr ""
+
+#: src/Transfer/SponsorFields.php
+#: templates/admin/sponsor-form.php
+msgid "Type"
+msgstr ""
+
+#: templates/admin/settings.php
+#: templates/admin/setup.php
+msgid "Type of organization"
+msgstr ""
+
+#: templates/admin/categories.php
+msgid "Typical categories are main sponsor, gold partner, silver partner or media partner."
+msgstr ""
+
+#: templates/admin/projects.php
+msgid "Typical entries are a summer festival, the youth department or a new sports hall."
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Türkiye"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Ukraine"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Uninstall"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "United Kingdom"
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "United States"
+msgstr ""
+
+#: templates/admin/import-map.php
+msgid "Update with the values from the file (empty cells keep the current value)"
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+#: templates/admin/import-report.php
+msgid "Updated"
+msgstr ""
+
+#: templates/admin/transfer.php
+msgid "Upload and continue"
+msgstr ""
+
+#: templates/admin/transfer.php
+msgid "Upload the file. The first line must contain the column headings."
+msgstr ""
+
+#: templates/admin/settings.php
+#: templates/admin/setup.php
+#: templates/admin/sponsor-form.php
+msgid "Use as logo"
+msgstr ""
+
+#: templates/admin/settings.php
+#: templates/admin/setup.php
+msgid "Used in reports and e-mails. If empty, the site title is used."
+msgstr ""
+
+#: templates/admin/category-form.php
+msgid "Used in shortcodes, for example category=\"gold\". Lowercase letters, digits and hyphens. If empty, it is created from the name."
+msgstr ""
+
+#: templates/admin/project-form.php
+msgid "Used in shortcodes, for example project=\"summer-festival\". Lowercase letters, digits and hyphens. If empty, it is created from the name."
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Used in the shortcode. If empty, it is created from the name."
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Used when no page is chosen: an address, for example of another website, or an e-mail address. Without page and target there is no button."
+msgstr ""
+
+#: src/Sponsors/SponsorOptions.php
+msgid "Vatican City"
+msgstr ""
+
+#: src/Admin/Pages/HelpPage.php
+msgid "Versions and the state of the database. Useful to have at hand for support requests."
+msgstr ""
+
+#: src/Security/Roles.php
+msgid "View sponsors"
+msgstr ""
+
+#: src/Security/Roles.php
+msgid "View the dashboard"
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "WP-Cron"
+msgstr ""
+
+#: src/Admin/Pages/SetupPage.php
+#: src/Blocks/ContactBlock.php
+#: src/Privacy/PrivacyTools.php
+#: src/Transfer/SponsorFields.php
+#: templates/admin/project-form.php
+#: templates/admin/settings.php
+#: templates/admin/setup.php
+#: templates/admin/sponsor-form.php
+#: templates/public/contact.php
+msgid "Website"
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Website display"
+msgstr ""
+
+#: src/Admin/Pages/SetupPage.php
+msgid "Welcome"
+msgstr ""
+
+#: src/Admin/SetupNotice.php
+#: templates/admin/dashboard.php
+msgid "Welcome to Sponsor Manager"
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Which data is public?"
+msgstr ""
+
+#: templates/admin/display-form.php
+msgid "Width of the logo column"
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+#: templates/admin/import-report.php
+msgid "Will be added"
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+#: templates/admin/import-report.php
+msgid "Will be left unchanged"
+msgstr ""
+
+#: src/Admin/Pages/TransferPage.php
+#: templates/admin/import-report.php
+msgid "Will be updated"
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+#: templates/admin/display-form.php
+msgid "With a selection, only sponsors assigned to one of these entries are shown."
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+#: templates/admin/display-form.php
+msgid "Without a selection, sponsors of all categories are shown."
+msgstr ""
+
+#: templates/admin/import-map.php
+msgid "Without this, unknown names are reported and left out. New entries are created as projects, not departments; their names are not released for the website."
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+msgid "WordPress version"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Year"
+msgstr ""
+
+#: src/Admin/Pages/SystemStatusPage.php
+#: src/Transfer/SponsorExporter.php
+#: src/Transfer/SponsorImporter.php
+msgid "Yes"
+msgstr ""
+
+#: templates/admin/help.php
+msgid "Yes. Deactivating and deleting keep all data, unless the removal of all data is switched on in the settings."
+msgstr ""
+
+#: templates/admin/sponsor-form.php
+msgid "You are not allowed to change the publication."
+msgstr ""
+
+#: src/Admin/Pages/CategoriesPage.php
+#: src/Admin/Pages/DisplaysPage.php
+#: src/Admin/Pages/ProjectsPage.php
+#: src/Admin/Pages/RolesPage.php
+#: src/Admin/Pages/SetupPage.php
+#: src/Admin/Pages/SponsorsPage.php
+#: src/Admin/Pages/SystemStatusPage.php
+#: src/Admin/Pages/TransferPage.php
+#: src/Rest/RestApi.php
+#: src/Rest/RestCollection.php
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: src/Admin/Menu.php
+msgid "You are not allowed to view this page."
+msgstr ""
+
+#: templates/admin/sponsor-form.php
+msgid "Your own reference number, optional. Each number can be used only once."
+msgstr ""
+
+#: templates/admin/setup.php
+msgid "Your user account may not create categories or sponsors. This step is skipped."
+msgstr ""
+
+#: templates/admin/import-map.php
+msgid "— Do not import —"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "— No page —"
+msgstr ""
+
+#: templates/admin/sponsor-form.php
+msgid "— Nobody —"
+msgstr ""
+
+#: templates/admin/sponsor-form.php
+msgid "— Not specified —"
+msgstr ""
+
+#: src/Blocks/SponsorsBlock.php
+msgid "— Settings of this block —"
+msgstr ""

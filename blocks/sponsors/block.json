@@ -1,0 +1,32 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sponsor-manager/sponsors",
+	"title": "Sponsors",
+	"category": "widgets",
+	"icon": "groups",
+	"description": "Shows sponsors as a logo grid or list.",
+	"keywords": [ "sponsor", "logo", "partner" ],
+	"textdomain": "sponman",
+	"attributes": {
+		"display": { "type": "string", "default": "" },
+		"layout": { "type": "string", "enum": [ "grid", "list" ], "default": "grid" },
+		"columns": { "type": "integer", "default": 4 },
+		"categoryIds": { "type": "array", "items": { "type": "integer" }, "default": [] },
+		"projectIds": { "type": "array", "items": { "type": "integer" }, "default": [] },
+		"group": { "type": "boolean", "default": false },
+		"orderby": { "type": "string", "enum": [ "order", "name" ], "default": "order" },
+		"limit": { "type": "integer", "default": 0 },
+		"names": { "type": "boolean", "default": false },
+		"description": { "type": "boolean", "default": false },
+		"link": { "type": "boolean", "default": true },
+		"newTab": { "type": "boolean", "default": true },
+		"sponsored": { "type": "boolean", "default": true }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"html": false
+	},
+	"editorScript": "sponman-block-sponsors",
+	"style": "sponman-public"
+}

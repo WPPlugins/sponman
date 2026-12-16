@@ -1,0 +1,2065 @@
+# German translation of SponMan – Sponsor Manager.
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SponMan – Sponsor Manager 0.9.10\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: sponman\n"
+
+msgid "%1$d of %2$d applied"
+msgstr "%1$d von %2$d angewendet"
+
+msgid "%1$s of %2$s lines"
+msgstr "%1$s von %2$s Zeilen"
+
+msgid "%1$s: \"%2$s\" does not exist and is left out."
+msgstr "%1$s: „%2$s“ gibt es nicht und wird ausgelassen."
+
+msgid "%1$s: \"%2$s\" is not a date. Use 2026-03-31 or 31.03.2026."
+msgstr "%1$s: „%2$s“ ist kein Datum. Erlaubt sind 2026-03-31 oder 31.03.2026."
+
+msgid "%1$s: \"%2$s\" is not a known value."
+msgstr "%1$s: „%2$s“ ist kein bekannter Wert."
+
+msgid "%1$s: \"%2$s\" is not a whole number."
+msgstr "%1$s: „%2$s“ ist keine ganze Zahl."
+
+msgid "%1$s: \"%2$s\" is not understood. Use yes or no."
+msgstr "%1$s: „%2$s“ wird nicht verstanden. Erlaubt sind ja oder nein."
+
+msgid "%s further lines with remarks are not listed."
+msgstr "%s weitere Zeilen mit Hinweisen sind nicht aufgeführt."
+
+msgid "(exists)"
+msgstr "(vorhanden)"
+
+msgid "(opens in a new tab)"
+msgstr "(öffnet in einem neuen Tab)"
+
+msgid "0 shows all matching sponsors."
+msgstr "0 zeigt alle passenden Sponsoren."
+
+msgid "A database update failed. Your existing data was not changed. The update is retried automatically; you can also start it on the System status page."
+msgstr "Eine Datenbankaktualisierung ist fehlgeschlagen. Die vorhandenen Daten wurden nicht verändert. Die Aktualisierung wird automatisch wiederholt; sie lässt sich auch auf der Seite „Systemstatus“ starten."
+
+msgid "A display stores how sponsors are shown on the website: layout, selection and design. Insert its shortcode into a page; later changes here apply everywhere it is used."
+msgstr "Eine Darstellung legt fest, wie Sponsoren auf der Website erscheinen: Layout, Auswahl und Gestaltung. Ihr Shortcode wird in eine Seite eingefügt; spätere Änderungen hier wirken überall, wo sie verwendet wird."
+
+msgid "A saved display brings its own layout and design. It is managed under Sponsor Manager, Displays."
+msgstr "Eine gespeicherte Darstellung bringt Layout und Gestaltung mit. Verwaltet wird sie unter „Sponsor Manager → Darstellungen“."
+
+msgid "A saved display with its own design; create it under Displays and copy the shortcode from there."
+msgstr "Eine gespeicherte Darstellung mit eigener Gestaltung; unter „Darstellungen“ anlegen und den Shortcode von dort kopieren."
+
+msgid "A single sponsor; the ID is shown in the sponsor list."
+msgstr "Ein einzelner Sponsor; die ID steht in der Sponsorenliste."
+
+msgid "A sponsor counts as existing if its sponsor number matches, or its name if the file has no sponsor number."
+msgstr "Ein Sponsor gilt als vorhanden, wenn die Sponsorennummer übereinstimmt, oder der Name, falls die Datei keine Sponsorennummer enthält."
+
+msgid "Active modules"
+msgstr "Aktive Module"
+
+msgid "Active sponsors"
+msgstr "Aktive Sponsoren"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Add category"
+msgstr "Kategorie hinzufügen"
+
+msgid "Add display"
+msgstr "Darstellung hinzufügen"
+
+msgid "Add project or department"
+msgstr "Projekt oder Abteilung hinzufügen"
+
+msgid "Add sponsor"
+msgstr "Sponsor hinzufügen"
+
+msgid "Added"
+msgstr "Hinzugefügt"
+
+msgid "Address and contact"
+msgstr "Adresse und Kontakt"
+
+msgid "Albania"
+msgstr "Albanien"
+
+msgid "Alignment"
+msgstr "Ausrichtung"
+
+msgid "All amounts are recorded in this currency."
+msgstr "Alle Beträge werden in dieser Währung erfasst."
+
+msgid "All categories"
+msgstr "Alle Kategorien"
+
+msgid "All projects and departments"
+msgstr "Alle Projekte und Abteilungen"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "Already exists and is left unchanged."
+msgstr "Bereits vorhanden, bleibt unverändert."
+
+msgid "Andorra"
+msgstr "Andorra"
+
+msgid "Another database update is running right now. Please try again in a few minutes."
+msgstr "Gerade läuft bereits eine Datenbankaktualisierung. Bitte in einigen Minuten erneut versuchen."
+
+msgid "Apply"
+msgstr "Anwenden"
+
+msgid "Archive"
+msgstr "Archivieren"
+
+msgid "Archived"
+msgstr "Archiviert"
+
+msgid "Association or federation"
+msgstr "Verband"
+
+msgid "At most %1$s sponsors and %2$s per file. Several categories or projects in one cell are separated by a vertical bar (|). Logos cannot be imported."
+msgstr "Höchstens %1$s Sponsoren und %2$s je Datei. Mehrere Kategorien oder Projekte in einer Zelle werden durch einen senkrechten Strich (|) getrennt. Logos lassen sich nicht importieren."
+
+msgid "Australia"
+msgstr "Australien"
+
+msgid "Austria"
+msgstr "Österreich"
+
+msgid "Back to Import / Export"
+msgstr "Zurück zu Import / Export"
+
+msgid "Back to list"
+msgstr "Zurück zur Liste"
+
+msgid "Back to the columns"
+msgstr "Zurück zu den Spalten"
+
+msgid "Back"
+msgstr "Zurück"
+
+msgid "Background color behind each sponsor"
+msgstr "Hintergrundfarbe hinter jedem Sponsor"
+
+msgid "Background color"
+msgstr "Hintergrundfarbe"
+
+msgid "Background"
+msgstr "Hintergrund"
+
+msgid "Belgium"
+msgstr "Belgien"
+
+msgid "Bicycle shop and workshop in the town centre."
+msgstr "Fahrradgeschäft mit Werkstatt in der Innenstadt."
+
+msgid "Border around each sponsor"
+msgstr "Rahmen um jeden Sponsor"
+
+msgid "Border color"
+msgstr "Rahmenfarbe"
+
+msgid "Border"
+msgstr "Rahmen"
+
+msgid "Bosnia and Herzegovina"
+msgstr "Bosnien und Herzegowina"
+
+msgid "Brazil"
+msgstr "Brasilien"
+
+msgid "Bulgaria"
+msgstr "Bulgarien"
+
+msgid "By category"
+msgstr "Nach Kategorie"
+
+msgid "By default, deactivating or deleting the plugin keeps all data. This can be changed in the settings."
+msgstr "Standardmäßig bleiben beim Deaktivieren oder Löschen des Plugins alle Daten erhalten. Das lässt sich in den Einstellungen ändern."
+
+msgid "By project or department"
+msgstr "Nach Projekt oder Abteilung"
+
+msgid "By status"
+msgstr "Nach Status"
+
+msgid "By the date \"Sponsor since\"; without it, by the day the sponsor was created."
+msgstr "Nach dem Datum „Sponsor seit“; ohne dieses Datum nach dem Tag, an dem der Sponsor angelegt wurde."
+
+msgid "CSV file"
+msgstr "CSV-Datei"
+
+msgid "Canada"
+msgstr "Kanada"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Cannot be imported"
+msgstr "Nicht importierbar"
+
+msgid "Categories group the sponsors, for example by the size of their support. On the website they can be used as headings and filters."
+msgstr "Kategorien gliedern die Sponsoren, zum Beispiel nach dem Umfang der Unterstützung. Auf der Website dienen sie als Überschriften und Filter."
+
+msgid "Categories group your sponsors, for example by sponsoring level. They are used to filter and arrange the sponsors on your website."
+msgstr "Kategorien gliedern die Sponsoren, zum Beispiel nach Sponsoring-Stufe. Über sie lassen sich die Sponsoren auf der Website filtern und anordnen."
+
+msgid "Categories with a lower number come first."
+msgstr "Kategorien mit einer niedrigeren Zahl stehen weiter vorn."
+
+msgid "Categories"
+msgstr "Kategorien"
+
+msgid "Category deleted. The sponsors of this category were kept."
+msgstr "Kategorie gelöscht. Die Sponsoren dieser Kategorie bleiben erhalten."
+
+
+msgid "Category saved."
+msgstr "Kategorie gespeichert."
+
+msgid "Category"
+msgstr "Kategorie"
+
+msgid "Centered"
+msgstr "Zentriert"
+
+msgid "Check file"
+msgstr "Datei prüfen"
+
+msgid "Check the result and start the import."
+msgstr "Ergebnis prüfen und den Import starten."
+
+msgid "Checking the file …"
+msgstr "Datei wird geprüft …"
+
+msgid "China"
+msgstr "China"
+
+msgid "Choose which column fills which field."
+msgstr "Auswählen, welche Spalte welches Feld füllt."
+
+msgid "City"
+msgstr "Ort"
+
+msgid "Color"
+msgstr "Farbe"
+
+msgid "Column in the file"
+msgstr "Spalte in der Datei"
+
+msgid "Columns"
+msgstr "Spalten"
+
+msgid "Coming soon"
+msgstr "Demnächst verfügbar"
+
+msgid "Comma"
+msgstr "Komma"
+
+msgid "Company name or name of the sponsor."
+msgstr "Firmenname oder Name des Sponsors."
+
+msgid "Company"
+msgstr "Unternehmen"
+
+msgid "Contact data and internal notes of the sponsor \"%s\" were removed. The sponsor itself was kept; please check whether more has to be deleted or legal retention periods apply."
+msgstr "Kontaktdaten und interne Notizen des Sponsors „%s“ wurden entfernt. Der Sponsor selbst bleibt erhalten; bitte prüfen, ob mehr zu löschen ist oder gesetzliche Aufbewahrungsfristen gelten."
+
+msgid "Continue"
+msgstr "Fortsetzen"
+
+msgid "Corner radius"
+msgstr "Eckenradius"
+
+msgid "Country"
+msgstr "Land"
+
+msgid "Create a draft page \"Our sponsors\" with the logo grid"
+msgstr "Seite „Unsere Sponsoren“ mit dem Logo-Raster als Entwurf anlegen"
+
+msgid "Create these categories:"
+msgstr "Diese Kategorien anlegen:"
+
+msgid "Created"
+msgstr "Angelegt"
+
+msgid "Croatia"
+msgstr "Kroatien"
+
+msgid "Cultural organization"
+msgstr "Kulturverein oder Kultureinrichtung"
+
+msgid "Currency"
+msgstr "Währung"
+
+msgid "Cyprus"
+msgstr "Zypern"
+
+msgid "Czechia"
+msgstr "Tschechien"
+
+msgid "Dashboard"
+msgstr "Dashboard"
+
+msgid "Data removal"
+msgstr "Datenlöschung"
+
+msgid "Database charset"
+msgstr "Zeichensatz der Datenbank"
+
+msgid "Database server"
+msgstr "Datenbankserver"
+
+msgid "Database update required"
+msgstr "Datenbankaktualisierung erforderlich"
+
+msgid "Database updates"
+msgstr "Datenbankaktualisierungen"
+
+msgid "Declined"
+msgstr "Abgelehnt"
+
+msgid "Delete all sponsor data when the plugin is deleted"
+msgstr "Alle Sponsorendaten löschen, wenn das Plugin gelöscht wird"
+
+msgid "Delete permanently"
+msgstr "Endgültig löschen"
+
+msgid "Delete this category? The sponsors of this category are kept."
+msgstr "Diese Kategorie löschen? Die Sponsoren dieser Kategorie bleiben erhalten."
+
+msgid "Delete this display? Pages that use its shortcode will no longer show sponsors there."
+msgstr "Diese Darstellung löschen? Seiten, die ihren Shortcode verwenden, zeigen dort keine Sponsoren mehr."
+
+msgid "Delete this entry? Its sponsors are kept."
+msgstr "Diesen Eintrag löschen? Die zugeordneten Sponsoren bleiben erhalten."
+
+msgid "Delete this sponsor permanently? This cannot be undone."
+msgstr "Diesen Sponsor endgültig löschen? Das lässt sich nicht rückgängig machen."
+
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "Denmark"
+msgstr "Dänemark"
+
+msgid "Department"
+msgstr "Abteilung"
+
+msgid "Description"
+msgstr "Beschreibung"
+
+msgid "Design"
+msgstr "Gestaltung"
+
+msgid "Disabled in wp-config.php (a server cron job must call wp-cron.php)"
+msgstr "In der wp-config.php deaktiviert (ein Cronjob des Servers muss wp-cron.php aufrufen)"
+
+msgid "Display deleted. Shortcodes that used it no longer show anything."
+msgstr "Darstellung gelöscht. Shortcodes, die sie verwendet haben, zeigen nichts mehr an."
+
+msgid "Display saved."
+msgstr "Darstellung gespeichert."
+
+msgid "Display"
+msgstr "Darstellung"
+
+msgid "Displays"
+msgstr "Darstellungen"
+
+msgid "Done"
+msgstr "Fertig"
+
+msgid "Download CSV file"
+msgstr "CSV-Datei herunterladen"
+
+
+msgid "E-mail"
+msgstr "E-Mail"
+
+msgid "Edit category"
+msgstr "Kategorie bearbeiten"
+
+msgid "Edit display"
+msgstr "Darstellung bearbeiten"
+
+msgid "Edit project or department"
+msgstr "Projekt oder Abteilung bearbeiten"
+
+msgid "Edit sponsor"
+msgstr "Sponsor bearbeiten"
+
+msgid "Edit the new page \"Our sponsors\""
+msgstr "Die neue Seite „Unsere Sponsoren“ bearbeiten"
+
+msgid "Edit"
+msgstr "Bearbeiten"
+
+msgid "Enabled"
+msgstr "Aktiviert"
+
+msgid "Enlarge slightly"
+msgstr "Leicht vergrößern"
+
+msgid "Enter a first sponsor, or leave the name empty to skip this. Further details and the logo are added in the sponsor form; an existing list can be imported as a CSV file."
+msgstr "Einen ersten Sponsor eintragen oder den Namen leer lassen, um das zu überspringen. Weitere Angaben und das Logo kommen im Sponsorenformular dazu; eine vorhandene Liste lässt sich als CSV-Datei importieren."
+
+msgid "Entries with a lower number come first."
+msgstr "Einträge mit einer kleineren Zahl stehen weiter vorn."
+
+msgid "Entry deleted. Its sponsors were kept."
+msgstr "Eintrag gelöscht. Die zugeordneten Sponsoren bleiben erhalten."
+
+msgid "Entry saved."
+msgstr "Eintrag gespeichert."
+
+msgid "Environment"
+msgstr "Umgebung"
+
+msgid "Estonia"
+msgstr "Estland"
+
+msgid "Event organizer"
+msgstr "Veranstalter"
+
+msgid "Every step can be skipped and everything can be changed later in the menu. Nothing is published on the website without your choice."
+msgstr "Jeder Schritt lässt sich überspringen, und alles kann später im Menü geändert werden. Ohne ausdrückliche Auswahl wird nichts auf der Website veröffentlicht."
+
+msgid "Examples from the file"
+msgstr "Beispiele aus der Datei"
+
+msgid "Existing categories:"
+msgstr "Vorhandene Kategorien:"
+
+msgid "Export sponsors"
+msgstr "Sponsoren exportieren"
+
+msgid "Fade slightly"
+msgstr "Leicht abblenden"
+
+msgid "Family bakery that has supported us for many years."
+msgstr "Familienbäckerei, die uns seit vielen Jahren unterstützt."
+
+msgid "Field"
+msgstr "Feld"
+
+msgid "Fields that can be imported"
+msgstr "Felder, die importiert werden können"
+
+
+msgid "File %1$s with %2$s sponsors. Choose for each column of the file which field it fills. Columns that fit were assigned automatically."
+msgstr "Datei %1$s mit %2$s Sponsoren. Für jede Spalte der Datei auswählen, welches Feld sie füllt. Passende Spalten wurden automatisch zugeordnet."
+
+msgid "Filter by category"
+msgstr "Nach Kategorie filtern"
+
+msgid "Filter by project or department"
+msgstr "Nach Projekt oder Abteilung filtern"
+
+msgid "Filter"
+msgstr "Filtern"
+
+msgid "Finish setup"
+msgstr "Einrichtung abschließen"
+
+msgid "Finland"
+msgstr "Finnland"
+
+msgid "First contact"
+msgstr "Erstkontakt"
+
+msgid "First sponsor"
+msgstr "Erster Sponsor"
+
+msgid "For the logo grid. Small screens automatically show fewer columns."
+msgstr "Für das Logo-Raster. Kleine Bildschirme zeigen automatisch weniger Spalten."
+
+msgid "Former"
+msgstr "Ehemalig"
+
+msgid "France"
+msgstr "Frankreich"
+
+msgid "General contact address. Not shown on the website."
+msgstr "Allgemeine Kontaktadresse. Wird nicht auf der Website angezeigt."
+
+msgid "General"
+msgstr "Allgemein"
+
+msgid "Germany"
+msgstr "Deutschland"
+
+msgid "Go to the sponsors"
+msgstr "Zu den Sponsoren"
+
+msgid "Gray, in color on hover"
+msgstr "Grau, beim Überfahren farbig"
+
+msgid "Greece"
+msgstr "Griechenland"
+
+msgid "Group by category, with headings"
+msgstr "Nach Kategorie gruppieren, mit Überschriften"
+
+msgid "Grouped by category, with headings."
+msgstr "Nach Kategorie gruppiert, mit Überschriften."
+
+msgid "Heading 2"
+msgstr "Überschrift 2"
+
+msgid "Heading 3"
+msgstr "Überschrift 3"
+
+msgid "Heading 4"
+msgstr "Überschrift 4"
+
+msgid "Hover effect"
+msgstr "Hover-Effekt"
+
+msgid "Hungary"
+msgstr "Ungarn"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "Iceland"
+msgstr "Island"
+
+msgid "Import %s sponsors now"
+msgstr "%s Sponsoren jetzt importieren"
+
+msgid "Import / Export"
+msgstr "Import / Export"
+
+msgid "Import another file"
+msgstr "Weitere Datei importieren"
+
+msgid "Import sponsors"
+msgstr "Sponsoren importieren"
+
+msgid "Import sponsors: assign columns"
+msgstr "Sponsoren importieren: Spalten zuordnen"
+
+msgid "Import sponsors: check"
+msgstr "Sponsoren importieren: Prüfung"
+
+msgid "Import sponsors: import"
+msgstr "Sponsoren importieren: Import"
+
+msgid "Import sponsors: result"
+msgstr "Sponsoren importieren: Ergebnis"
+
+msgid "Importing sponsors …"
+msgstr "Sponsoren werden importiert …"
+
+msgid "In contact"
+msgstr "Im Kontakt"
+
+msgid "In the block editor, the block \"Sponsors\" offers the same without a shortcode."
+msgstr "Im Block-Editor bietet der Block „Sponsoren“ dasselbe ohne Shortcode."
+
+msgid "Inactive entries are no longer offered for new assignments. Existing assignments and shortcodes keep working."
+msgstr "Inaktive Einträge werden für neue Zuordnungen nicht mehr angeboten. Bestehende Zuordnungen und Shortcodes funktionieren weiter."
+
+msgid "Inactive"
+msgstr "Inaktiv"
+
+msgid "India"
+msgstr "Indien"
+
+msgid "Industry"
+msgstr "Branche"
+
+msgid "Insert one of these shortcodes into a page or post. Only sponsors with the option \"Show on the website\" appear."
+msgstr "Einen dieser Shortcodes in eine Seite oder einen Beitrag einfügen. Es erscheinen nur Sponsoren mit der Option „Auf der Website anzeigen“."
+
+msgid "Insert this shortcode into a page or post."
+msgstr "Diesen Shortcode in eine Seite oder einen Beitrag einfügen."
+
+msgid "Installed data version"
+msgstr "Installierte Datenversion"
+
+msgid "Internal note; it is not shown on the website."
+msgstr "Interne Notiz; sie erscheint nicht auf der Website."
+
+msgid "Internal notes"
+msgstr "Interne Notizen"
+
+msgid "Internal"
+msgstr "Intern"
+
+msgid "Ireland"
+msgstr "Irland"
+
+msgid "Italy"
+msgstr "Italien"
+
+msgid "Japan"
+msgstr "Japan"
+
+msgid "Kind"
+msgstr "Art"
+
+msgid "Kosovo"
+msgstr "Kosovo"
+
+msgid "Large files are checked step by step. Nothing is saved yet."
+msgstr "Große Dateien werden schrittweise geprüft. Gespeichert wird noch nichts."
+
+msgid "Large files are processed step by step with a progress bar."
+msgstr "Große Dateien werden schrittweise mit Fortschrittsanzeige verarbeitet."
+
+msgid "Large files need JavaScript. Please enable it or split the file into parts of at most 500 sponsors."
+msgstr "Große Dateien benötigen JavaScript. Bitte JavaScript einschalten oder die Datei in Teile mit höchstens 500 Sponsoren aufteilen."
+
+msgid "Largest height of a logo; wide logos stay within their column."
+msgstr "Größte Höhe eines Logos; breite Logos bleiben innerhalb ihrer Spalte."
+
+msgid "Latvia"
+msgstr "Lettland"
+
+msgid "Layout and content"
+msgstr "Layout und Inhalt"
+
+msgid "Layout"
+msgstr "Layout"
+
+msgid "Leave unchanged and only add new sponsors"
+msgstr "Unverändert lassen und nur neue Sponsoren hinzufügen"
+
+msgid "Left unchanged"
+msgstr "Unverändert gelassen"
+
+msgid "Left"
+msgstr "Links"
+
+msgid "Legal form"
+msgstr "Rechtsform"
+
+msgid "Liechtenstein"
+msgstr "Liechtenstein"
+
+msgid "Line"
+msgstr "Zeile"
+
+msgid "Lines that cannot be imported are left out. They can be corrected in the file and imported later."
+msgstr "Nicht importierbare Zeilen werden ausgelassen. Sie lassen sich in der Datei korrigieren und später importieren."
+
+msgid "Lines with remarks"
+msgstr "Zeilen mit Hinweisen"
+
+msgid "Link to the sponsor website"
+msgstr "Auf die Website des Sponsors verlinken"
+
+msgid "Links"
+msgstr "Links"
+
+msgid "List with logo, name and description."
+msgstr "Liste mit Logo, Name und Beschreibung."
+
+msgid "Lithuania"
+msgstr "Litauen"
+
+msgid "Logo and contact"
+msgstr "Logo und Kontakt"
+
+msgid "Logo grid with all published sponsors."
+msgstr "Logo-Raster mit allen veröffentlichten Sponsoren."
+
+msgid "Logo grid"
+msgstr "Logo-Raster"
+
+msgid "Logo grid, columns: %s"
+msgstr "Logo-Raster, Spalten: %s"
+
+msgid "Logo height"
+msgstr "Logohöhe"
+
+msgid "Logo of the organization"
+msgstr "Logo der Organisation"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Logos without a link to the sponsor website."
+msgstr "Logos ohne Link zur Website des Sponsors."
+
+msgid "Luxembourg"
+msgstr "Luxemburg"
+
+msgid "Main currency"
+msgstr "Hauptwährung"
+
+msgid "Main sponsor (sample)"
+msgstr "Hauptsponsor (Beispiel)"
+
+msgid "Main sponsor"
+msgstr "Hauptsponsor"
+
+msgid "Malta"
+msgstr "Malta"
+
+msgid "Manage categories"
+msgstr "Kategorien verwalten"
+
+msgid "Manage projects and departments"
+msgstr "Projekte und Abteilungen verwalten"
+
+msgid "Mark links as sponsored for search engines (rel=\"sponsored\")"
+msgstr "Links für Suchmaschinen als gesponsert kennzeichnen (rel=\"sponsored\")"
+
+msgid "Maximum number"
+msgstr "Höchstzahl"
+
+msgid "Moldova"
+msgstr "Republik Moldau"
+
+msgid "Monaco"
+msgstr "Monaco"
+
+msgid "Montenegro"
+msgstr "Montenegro"
+
+msgid "Multisite"
+msgstr "Multisite"
+
+msgid "Name below the logo (the list always shows the name)"
+msgstr "Name unter dem Logo (die Liste zeigt den Namen immer)"
+
+msgid "Name of the organization"
+msgstr "Name der Organisation"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Names"
+msgstr "Namen"
+
+msgid "Names, colours and order can be changed under Categories, and further categories added."
+msgstr "Namen, Farben und Reihenfolge lassen sich unter „Kategorien“ ändern, weitere Kategorien dort ergänzen."
+
+msgid "Negotiating"
+msgstr "In Verhandlung"
+
+msgid "Netherlands"
+msgstr "Niederlande"
+
+msgid "New Zealand"
+msgstr "Neuseeland"
+
+msgid "New in %d"
+msgstr "Neu in %d"
+
+msgid "New sponsors in %d"
+msgstr "Neue Sponsoren in %d"
+
+msgid "No categories yet"
+msgstr "Noch keine Kategorien"
+
+msgid "No category"
+msgstr "Keine Kategorie"
+
+msgid "No displays yet"
+msgstr "Noch keine Darstellungen"
+
+msgid "No file was uploaded. Please choose a CSV file."
+msgstr "Es wurde keine Datei hochgeladen. Bitte eine CSV-Datei auswählen."
+
+msgid "No projects or departments yet"
+msgstr "Noch keine Projekte oder Abteilungen"
+
+msgid "No published sponsors match these settings."
+msgstr "Zu diesen Einstellungen gibt es keine veröffentlichten Sponsoren."
+
+msgid "No sponsors assigned."
+msgstr "Keine Sponsoren zugeordnet."
+
+msgid "No sponsors match your search."
+msgstr "Keine Sponsoren zur Suche gefunden."
+
+msgid "No sponsors yet. Add your first sponsor with the button above."
+msgstr "Noch keine Sponsoren. Der erste Sponsor lässt sich über die Schaltfläche oben anlegen."
+
+msgid "No"
+msgstr "Nein"
+
+msgid "Non-profit organization"
+msgstr "Gemeinnützige Organisation"
+
+msgid "None"
+msgstr "Keiner"
+
+msgid "North Macedonia"
+msgstr "Nordmazedonien"
+
+msgid "Norway"
+msgstr "Norwegen"
+
+msgid "Not imported"
+msgstr "Nicht importiert"
+
+msgid "Not published"
+msgstr "Nicht veröffentlicht"
+
+msgid "Not published: publishing sponsors requires an additional permission."
+msgstr "Nicht veröffentlicht: Für das Veröffentlichen von Sponsoren ist eine zusätzliche Berechtigung nötig."
+
+msgid "Nothing has been saved yet. This is what the import would do:"
+msgstr "Bisher wurde nichts gespeichert. Das würde der Import tun:"
+
+msgid "Nothing was changed. Only archived sponsors can be restored or deleted."
+msgstr "Es wurde nichts geändert. Nur archivierte Sponsoren lassen sich wiederherstellen oder löschen."
+
+msgid "Number of sponsors"
+msgstr "Anzahl der Sponsoren"
+
+msgid "Number"
+msgstr "Nummer"
+
+msgid "Off by default: deactivating or deleting the plugin keeps all data. If you switch this on, deleting the plugin permanently removes all sponsors, categories, displays and settings. This cannot be undone."
+msgstr "Standardmäßig aus: Beim Deaktivieren oder Löschen des Plugins bleiben alle Daten erhalten. Ist diese Option eingeschaltet, werden beim Löschen des Plugins alle Sponsoren, Kategorien, Darstellungen und Einstellungen dauerhaft entfernt. Das lässt sich nicht rückgängig machen."
+
+msgid "Offer made"
+msgstr "Angebot erstellt"
+
+msgid "On website"
+msgstr "Auf der Website"
+
+msgid "Only one category; use the short name of the category. Several are separated by commas."
+msgstr "Nur eine Kategorie; anzugeben ist der Kurzname der Kategorie. Mehrere werden durch Kommas getrennt."
+
+msgid "Only published sponsors appear in the public sponsor displays. Archived sponsors are never shown."
+msgstr "Nur veröffentlichte Sponsoren erscheinen in den öffentlichen Sponsorendarstellungen. Archivierte Sponsoren werden nie angezeigt."
+
+msgid "Only sponsors of one project or department; use its short name."
+msgstr "Nur Sponsoren eines Projekts oder einer Abteilung; anzugeben ist der Kurzname."
+
+msgid "Only the data that we publish on purpose is shown on the website: name, logo, description and website of a sponsor. Contact data and internal notes are never shown publicly."
+msgstr "Auf der Website erscheinen nur die Daten, die wir bewusst veröffentlichen: Name, Logo, Beschreibung und Website eines Sponsors. Kontaktdaten und interne Notizen werden nie öffentlich angezeigt."
+
+msgid "Open links in a new tab"
+msgstr "Links in einem neuen Tab öffnen"
+
+msgid "Order"
+msgstr "Reihenfolge"
+
+msgid "Organization"
+msgstr "Organisation"
+
+msgid "Other"
+msgstr "Sonstige"
+
+msgid "Our sponsors"
+msgstr "Unsere Sponsoren"
+
+msgid "PHP extensions"
+msgstr "PHP-Erweiterungen"
+
+msgid "PHP memory limit"
+msgstr "PHP-Speicherlimit"
+
+msgid "PHP version"
+msgstr "PHP-Version"
+
+msgid "Partner (sample)"
+msgstr "Partner (Beispiel)"
+
+msgid "Partner"
+msgstr "Partner"
+
+msgid "Paused"
+msgstr "Pausiert"
+
+msgid "Pending database updates:"
+msgstr "Ausstehende Datenbankaktualisierungen:"
+
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "Please assign a column to the name or to the sponsor number."
+msgstr "Bitte dem Namen oder der Sponsorennummer eine Spalte zuordnen."
+
+msgid "Please enter a name."
+msgstr "Bitte einen Namen eingeben."
+
+msgid "Please enter a short name using letters or digits."
+msgstr "Bitte einen Kurznamen aus Buchstaben oder Ziffern eingeben."
+
+msgid "Please enter a valid date."
+msgstr "Bitte ein gültiges Datum eingeben."
+
+msgid "Please enter a valid e-mail address."
+msgstr "Bitte eine gültige E-Mail-Adresse eingeben."
+
+msgid "Please enter a valid web address, for example https://www.example.com."
+msgstr "Bitte eine gültige Webadresse eingeben, zum Beispiel https://www.example.com."
+
+msgid "Please enter the name of the sponsor."
+msgstr "Bitte den Namen des Sponsors eingeben."
+
+msgid "Please keep this page open until the import is finished."
+msgstr "Diese Seite bitte geöffnet lassen, bis der Import abgeschlossen ist."
+
+msgid "Please upload a CSV file (ending in .csv or .txt). Spreadsheet files must first be saved as CSV."
+msgstr "Bitte eine CSV-Datei hochladen (Endung .csv oder .txt). Tabellendateien müssen zuerst als CSV gespeichert werden."
+
+msgid "Plugin version"
+msgstr "Plugin-Version"
+
+msgid "Plugin"
+msgstr "Plugin"
+
+msgid "Poland"
+msgstr "Polen"
+
+msgid "Portugal"
+msgstr "Portugal"
+
+msgid "Position of the sponsor"
+msgstr "Position des Sponsors"
+
+msgid "Position"
+msgstr "Position"
+
+msgid "Postal code"
+msgstr "Postleitzahl"
+
+msgid "Premium partner"
+msgstr "Premium-Partner"
+
+msgid "Preview"
+msgstr "Vorschau"
+
+msgid "Private individual"
+msgstr "Privatperson"
+
+msgid "Project or department"
+msgstr "Projekt oder Abteilung"
+
+msgid "Project"
+msgstr "Projekt"
+
+msgid "Projects & departments"
+msgstr "Projekte & Abteilungen"
+
+msgid "Projects and departments show what a sponsor supports, for example an event, a team or a building project. Sponsors are assigned in the sponsor form; on the website, sponsors can be shown per project or department."
+msgstr "Projekte und Abteilungen zeigen, was ein Sponsor unterstützt, zum Beispiel eine Veranstaltung, eine Mannschaft oder ein Bauvorhaben. Die Zuordnung erfolgt im Sponsorformular; auf der Website lassen sich Sponsoren je Projekt oder Abteilung anzeigen."
+
+msgid "Prospect"
+msgstr "Interessent"
+
+msgid "Public description"
+msgstr "Öffentliche Beschreibung"
+
+msgid "Public institution"
+msgstr "Öffentliche Einrichtung"
+
+msgid "Published on website"
+msgstr "Auf der Website veröffentlicht"
+
+msgid "Published"
+msgstr "Veröffentlicht"
+
+msgid "Reads sponsors from a CSV file, for example from an existing spreadsheet. Nothing is saved until the file has been checked in the last step."
+msgstr "Liest Sponsoren aus einer CSV-Datei ein, zum Beispiel aus einer vorhandenen Tabelle. Gespeichert wird erst, nachdem die Datei im letzten Schritt geprüft wurde."
+
+msgid "Regional bank and partner of our youth work."
+msgstr "Regionale Bank und Partner unserer Jugendarbeit."
+
+msgid "Remarks"
+msgstr "Hinweise"
+
+msgid "Remove logo"
+msgstr "Logo entfernen"
+
+msgid "Remove sample data"
+msgstr "Beispieldaten entfernen"
+
+msgid "Reset"
+msgstr "Zurücksetzen"
+
+msgid "Responsible person"
+msgstr "Zuständige Person"
+
+msgid "Responsible"
+msgstr "Zuständig"
+
+msgid "Restore"
+msgstr "Wiederherstellen"
+
+msgid "Result"
+msgstr "Ergebnis"
+
+msgid "Right"
+msgstr "Rechts"
+
+msgid "Romania"
+msgstr "Rumänien"
+
+msgid "Run database update now"
+msgstr "Datenbankaktualisierung jetzt ausführen"
+
+msgid "Same sponsor as in line %d of this file."
+msgstr "Derselbe Sponsor wie in Zeile %d dieser Datei."
+
+msgid "Sample data is already present. It can be removed in the last step."
+msgstr "Beispieldaten sind bereits vorhanden. Sie lassen sich im letzten Schritt entfernen."
+
+msgid "Sample data"
+msgstr "Beispieldaten"
+
+msgid "Sample record created by the setup assistant."
+msgstr "Beispieldatensatz, vom Einrichtungsassistenten angelegt."
+
+msgid "Sample sponsor: Becker Cycles"
+msgstr "Beispiel-Sponsor: Zweirad Becker"
+
+msgid "Sample sponsor: Miller Bakery"
+msgstr "Beispiel-Sponsor: Bäckerei Müller"
+
+msgid "Sample sponsor: Town Savings Bank"
+msgstr "Beispiel-Sponsor: Stadtsparkasse"
+
+msgid "San Marino"
+msgstr "San Marino"
+
+msgid "Save and continue"
+msgstr "Speichern und weiter"
+
+msgid "Save changes"
+msgstr "Änderungen speichern"
+
+msgid "Saved display"
+msgstr "Gespeicherte Darstellung"
+
+msgid "School or educational institution"
+msgstr "Schule oder Bildungseinrichtung"
+
+msgid "Search sponsors"
+msgstr "Sponsoren durchsuchen"
+
+msgid "Select %s"
+msgstr "%s auswählen"
+
+msgid "Select logo"
+msgstr "Logo auswählen"
+
+msgid "Selection"
+msgstr "Auswahl"
+
+msgid "Semicolon (usual for German spreadsheet programs)"
+msgstr "Semikolon (üblich für deutsche Tabellenprogramme)"
+
+msgid "Separator"
+msgstr "Trennzeichen"
+
+msgid "Serbia"
+msgstr "Serbien"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Setup assistant"
+msgstr "Einrichtungsassistent"
+
+msgid "Setup"
+msgstr "Einrichtung"
+
+msgid "Several sponsors have this name. Add the sponsor number to the file to say which one is meant."
+msgstr "Mehrere Sponsoren tragen diesen Namen. Die Sponsorennummer in der Datei ergänzen, damit klar ist, welcher gemeint ist."
+
+msgid "Short name"
+msgstr "Kurzname"
+
+msgid "Shortcode"
+msgstr "Shortcode"
+
+msgid "Show on the website"
+msgstr "Auf der Website anzeigen"
+
+msgid "Show sponsors on the website"
+msgstr "Sponsoren auf der Website anzeigen"
+
+msgid "Show the name below each logo"
+msgstr "Namen unter jedem Logo anzeigen"
+
+msgid "Show"
+msgstr "Anzeigen"
+
+msgid "Shows sponsors as a logo grid or list."
+msgstr "Zeigt Sponsoren als Logo-Raster oder Liste."
+
+msgid "Site language"
+msgstr "Sprache der Website"
+
+msgid "Skip setup"
+msgstr "Einrichtung überspringen"
+
+msgid "Skip the whole setup"
+msgstr "Gesamte Einrichtung überspringen"
+
+msgid "Skip this step"
+msgstr "Diesen Schritt überspringen"
+
+msgid "Slovakia"
+msgstr "Slowakei"
+
+msgid "Slovenia"
+msgstr "Slowenien"
+
+msgid "Sort by"
+msgstr "Sortieren nach"
+
+msgid "Sorted by name instead of position, at most eight sponsors."
+msgstr "Nach Name statt nach Position sortiert, höchstens acht Sponsoren."
+
+msgid "South Africa"
+msgstr "Südafrika"
+
+msgid "Spacing"
+msgstr "Abstand"
+
+msgid "Spain"
+msgstr "Spanien"
+
+msgid "Sponsor data is kept for the duration of the sponsorship and as long as legal retention periods require. On request we export the data stored for an e-mail address or remove the contact data."
+msgstr "Sponsorendaten werden für die Dauer der Partnerschaft und so lange gespeichert, wie gesetzliche Aufbewahrungsfristen es verlangen. Auf Anfrage exportieren wir die zu einer E-Mail-Adresse gespeicherten Daten oder entfernen die Kontaktdaten."
+
+msgid "Sponsor list"
+msgstr "Sponsorenliste"
+
+msgid "Sponsor number"
+msgstr "Sponsorennummer"
+
+msgid "Sponsor records that contain this e-mail address."
+msgstr "Sponsoren-Datensätze, die diese E-Mail-Adresse enthalten."
+
+msgid "Sponsor saved."
+msgstr "Sponsor gespeichert."
+
+msgid "Sponsor since"
+msgstr "Sponsor seit"
+
+msgid "Sponsor"
+msgstr "Sponsor"
+
+msgid "Sponsors archived: %s. They are no longer shown on the website."
+msgstr "Archivierte Sponsoren: %s. Sie werden nicht mehr auf der Website angezeigt."
+
+msgid "Sponsors at the end of each year. Archived sponsors are not counted."
+msgstr "Sponsoren am Ende des jeweiligen Jahres. Archivierte Sponsoren werden nicht mitgezählt."
+
+msgid "Sponsors can also be shown without a saved display, using the shortcodes listed on the dashboard."
+msgstr "Sponsoren lassen sich auch ohne gespeicherte Darstellung anzeigen, mit den Shortcodes aus der Übersicht auf dem Dashboard."
+
+msgid "Sponsors permanently deleted: %s."
+msgstr "Endgültig gelöschte Sponsoren: %s."
+
+msgid "Sponsors restored as active: %s. They are not published yet."
+msgstr "Als aktiv wiederhergestellte Sponsoren: %s. Sie sind noch nicht veröffentlicht."
+
+msgid "Sponsors that already exist"
+msgstr "Bereits vorhandene Sponsoren"
+
+msgid "Sponsors with a lower number come first in public displays."
+msgstr "Sponsoren mit einer niedrigeren Zahl stehen in öffentlichen Darstellungen weiter vorn."
+
+msgid "Sponsors with the option \"Show on the website\" appear wherever the shortcode [sponsor_manager] or the block \"Sponsors\" is inserted. Under Displays, designs can be saved and reused."
+msgstr "Sponsoren mit der Option „Auf der Website anzeigen“ erscheinen überall dort, wo der Shortcode [sponsor_manager] oder der Block „Sponsoren“ eingefügt ist. Unter „Darstellungen“ lassen sich Gestaltungen speichern und wiederverwenden."
+
+msgid "Sponsors"
+msgstr "Sponsoren"
+
+msgid "Sports club"
+msgstr "Sportverein"
+
+msgid "Start setup"
+msgstr "Einrichtung starten"
+
+msgid "Start"
+msgstr "Starten"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Step %1$d of %2$d: %3$s"
+msgstr "Schritt %1$d von %2$d: %3$s"
+
+msgid "Street and number"
+msgstr "Straße und Hausnummer"
+
+msgid "Street"
+msgstr "Straße"
+
+msgid "Suggested text. Please adapt it to the way sponsor data is actually used."
+msgstr "Textvorschlag. Bitte an die tatsächliche Verwendung der Sponsorendaten anpassen."
+
+msgid "Supporter"
+msgstr "Förderer"
+
+msgid "Sweden"
+msgstr "Schweden"
+
+msgid "Switzerland"
+msgstr "Schweiz"
+
+msgid "System status"
+msgstr "Systemstatus"
+
+msgid "Table prefix"
+msgstr "Tabellenpräfix"
+
+msgid "The basic setup is complete. These pages are the next stops:"
+msgstr "Die Grundeinrichtung ist abgeschlossen. Diese Seiten sind die nächsten Anlaufstellen:"
+
+msgid "The category could not be saved. Please try again."
+msgstr "Die Kategorie konnte nicht gespeichert werden. Bitte erneut versuchen."
+
+msgid "The category was not saved:"
+msgstr "Die Kategorie wurde nicht gespeichert:"
+
+msgid "The contact data of the sponsor \"%s\" was kept."
+msgstr "Die Kontaktdaten des Sponsors „%s“ wurden aufbewahrt."
+
+msgid "The data is stored on this website only. The plugin does not send it to third parties and does not load external scripts, fonts or trackers."
+msgstr "Die Daten werden ausschließlich auf dieser Website gespeichert. Das Plugin übermittelt sie nicht an Dritte und lädt keine externen Skripte, Schriften oder Tracker."
+
+msgid "The database is up to date."
+msgstr "Die Datenbank ist auf dem aktuellen Stand."
+
+msgid "The database update failed. Details are shown below."
+msgstr "Die Datenbankaktualisierung ist fehlgeschlagen. Details stehen weiter unten."
+
+msgid "The display could not be saved. Please try again."
+msgstr "Die Darstellung konnte nicht gespeichert werden. Bitte erneut versuchen."
+
+msgid "The display was not saved:"
+msgstr "Die Darstellung wurde nicht gespeichert:"
+
+msgid "The entry could not be saved. Please try again."
+msgstr "Der Eintrag konnte nicht gespeichert werden. Bitte erneut versuchen."
+
+msgid "The entry was not saved:"
+msgstr "Der Eintrag wurde nicht gespeichert:"
+
+msgid "The file contains column headings but no sponsors."
+msgstr "Die Datei enthält Spaltenüberschriften, aber keine Sponsoren."
+
+msgid "The file contains internal data such as notes and contact details. Store and share it with care."
+msgstr "Die Datei enthält interne Daten wie Notizen und Kontaktdaten. Sie sollte sorgfältig aufbewahrt und nur mit Bedacht weitergegeben werden."
+
+msgid "The file has more than %s sponsors. Please split it into several files."
+msgstr "Die Datei enthält mehr als %s Sponsoren. Bitte in mehrere Dateien aufteilen."
+
+msgid "The file has too many columns."
+msgstr "Die Datei hat zu viele Spalten."
+
+msgid "The file is empty."
+msgstr "Die Datei ist leer."
+
+msgid "The file is too large."
+msgstr "Die Datei ist zu groß."
+
+msgid "The first line of the file must contain the column headings."
+msgstr "Die erste Zeile der Datei muss die Spaltenüberschriften enthalten."
+
+msgid "The import is finished."
+msgstr "Der Import ist abgeschlossen."
+
+msgid "The last attempt on %s failed:"
+msgstr "Der letzte Versuch am %s ist fehlgeschlagen:"
+
+msgid "The logo on your website links to this address."
+msgstr "Das Logo auf der Website verlinkt auf diese Adresse."
+
+msgid "The page is saved as a draft and is only visible to visitors after it was published."
+msgstr "Die Seite wird als Entwurf gespeichert und ist für Besucher erst nach dem Veröffentlichen sichtbar."
+
+msgid "The preview updates while you change the settings. Fonts and colors on the website come from your theme and can differ."
+msgstr "Die Vorschau aktualisiert sich beim Ändern der Einstellungen. Schrift und Farben kommen auf der Website vom Theme und können abweichen."
+
+msgid "The sample data was removed."
+msgstr "Die Beispieldaten wurden entfernt."
+
+msgid "The selected logo is not an image from the media library."
+msgstr "Das gewählte Logo ist kein Bild aus der Mediathek."
+
+msgid "The server did not answer. Lines that are already processed are kept."
+msgstr "Der Server hat nicht geantwortet. Bereits verarbeitete Zeilen bleiben erhalten."
+
+msgid "The setup assistant leads through the first steps: organization, categories, the first sponsor and the display on the website. Every step can be skipped."
+msgstr "Der Einrichtungsassistent führt durch die ersten Schritte: Organisation, Kategorien, erster Sponsor und Darstellung auf der Website. Jeder Schritt lässt sich überspringen."
+
+msgid "The setup was already finished. Running it again keeps all existing data."
+msgstr "Die Einrichtung wurde bereits abgeschlossen. Ein erneuter Durchlauf lässt alle vorhandenen Daten bestehen."
+
+msgid "The sponsor could not be saved. Please check the name and the website address."
+msgstr "Der Sponsor konnte nicht gespeichert werden. Bitte Namen und Website-Adresse prüfen."
+
+msgid "The sponsor could not be saved. Please try again."
+msgstr "Der Sponsor konnte nicht gespeichert werden. Bitte erneut versuchen."
+
+msgid "The sponsor was not saved:"
+msgstr "Der Sponsor wurde nicht gespeichert:"
+
+msgid "The uploaded file is no longer available. Please upload it again."
+msgstr "Die hochgeladene Datei ist nicht mehr verfügbar. Bitte erneut hochladen."
+
+msgid "There are no categories yet."
+msgstr "Es gibt noch keine Kategorien."
+
+msgid "There are no projects or departments yet."
+msgstr "Es gibt noch keine Projekte oder Abteilungen."
+
+msgid "These details are never shown on the website."
+msgstr "Diese Angaben werden nie auf der Website angezeigt."
+
+msgid "They are clearly named as samples and appear on the website like real sponsors, so the display can be tried out. They can be removed again with one click in the last step, without touching your own data."
+msgstr "Sie sind deutlich als Beispiele benannt und erscheinen auf der Website wie echte Sponsoren, damit sich die Darstellung ausprobieren lässt. Im letzten Schritt lassen sie sich mit einem Klick wieder entfernen, ohne eigene Daten zu berühren."
+
+msgid "This area will be available in one of the next versions."
+msgstr "Dieser Bereich ist in einer der nächsten Versionen verfügbar."
+
+msgid "This assistant leads through the basic setup in a few minutes: your organization, the sponsor categories, a first sponsor and the display on the website."
+msgstr "Dieser Assistent führt in wenigen Minuten durch die Grundeinrichtung: Organisation, Sponsorenkategorien, ein erster Sponsor und die Darstellung auf der Website."
+
+msgid "This category no longer exists."
+msgstr "Diese Kategorie gibt es nicht mehr."
+
+msgid "This display no longer exists."
+msgstr "Diese Darstellung gibt es nicht mehr."
+
+msgid "This entry no longer exists."
+msgstr "Diesen Eintrag gibt es nicht mehr."
+
+
+msgid "This is not a text file. Spreadsheet files must first be saved as CSV."
+msgstr "Das ist keine Textdatei. Tabellendateien müssen zuerst als CSV gespeichert werden."
+
+msgid "This short name is already used by another category."
+msgstr "Dieser Kurzname wird bereits von einer anderen Kategorie verwendet."
+
+msgid "This short name is already used by another display."
+msgstr "Dieser Kurzname wird bereits von einer anderen Darstellung verwendet."
+
+msgid "This short name is already used by another project or department."
+msgstr "Dieser Kurzname wird bereits von einem anderen Projekt oder einer anderen Abteilung verwendet."
+
+msgid "This sponsor no longer exists."
+msgstr "Diesen Sponsor gibt es nicht mehr."
+
+msgid "This sponsor number is already used by another sponsor."
+msgstr "Diese Sponsorennummer wird bereits von einem anderen Sponsor verwendet."
+
+msgid "This text can be shown on your website together with the logo."
+msgstr "Dieser Text kann auf der Website zusammen mit dem Logo angezeigt werden."
+
+msgid "This website manages its sponsors with the plugin Sponsor Manager. For each sponsor, the following data can be stored in the database of this website: name, address, phone number, e-mail address, website, logo, description, internal notes and the member of our team who is responsible."
+msgstr "Diese Website verwaltet ihre Sponsoren mit dem Plugin Sponsor Manager. Zu jedem Sponsor können folgende Daten in der Datenbank dieser Website gespeichert werden: Name, Anschrift, Telefonnummer, E-Mail-Adresse, Website, Logo, Beschreibung, interne Notizen und das zuständige Mitglied unseres Teams."
+
+msgid "Three columns, with the name below each logo."
+msgstr "Drei Spalten, mit dem Namen unter jedem Logo."
+
+msgid "Time zone"
+msgstr "Zeitzone"
+
+msgid "Tip: export first to get a file with all column headings."
+msgstr "Tipp: Zuerst exportieren, um eine Datei mit allen Spaltenüberschriften zu erhalten."
+
+msgid "Type of organization"
+msgstr "Art der Organisation"
+
+msgid "Type"
+msgstr "Art"
+
+msgid "Typical categories are main sponsor, gold partner, silver partner or media partner."
+msgstr "Übliche Kategorien sind Hauptsponsor, Goldpartner, Silberpartner oder Medienpartner."
+
+msgid "Typical entries are a summer festival, the youth department or a new sports hall."
+msgstr "Typische Einträge sind ein Sommerfest, die Jugendabteilung oder eine neue Sporthalle."
+
+msgid "Türkiye"
+msgstr "Türkei"
+
+msgid "Ukraine"
+msgstr "Ukraine"
+
+msgid "Uninstall"
+msgstr "Deinstallation"
+
+msgid "United Kingdom"
+msgstr "Vereinigtes Königreich"
+
+msgid "United States"
+msgstr "Vereinigte Staaten"
+
+msgid "Update with the values from the file (empty cells keep the current value)"
+msgstr "Mit den Werten aus der Datei aktualisieren (leere Zellen behalten den bisherigen Wert)"
+
+msgid "Updated"
+msgstr "Aktualisiert"
+
+msgid "Upload and continue"
+msgstr "Hochladen und weiter"
+
+msgid "Upload the file. The first line must contain the column headings."
+msgstr "Datei hochladen. Die erste Zeile muss die Spaltenüberschriften enthalten."
+
+msgid "Use as logo"
+msgstr "Als Logo verwenden"
+
+msgid "Used in reports and e-mails. If empty, the site title is used."
+msgstr "Wird in Berichten und E-Mails verwendet. Bleibt das Feld leer, wird der Titel der Website verwendet."
+
+msgid "Used in shortcodes, for example category=\"gold\". Lowercase letters, digits and hyphens. If empty, it is created from the name."
+msgstr "Wird in Shortcodes verwendet, zum Beispiel category=\"gold\". Kleinbuchstaben, Ziffern und Bindestriche. Bleibt das Feld leer, wird der Kurzname aus dem Namen gebildet."
+
+msgid "Used in shortcodes, for example project=\"summer-festival\". Lowercase letters, digits and hyphens. If empty, it is created from the name."
+msgstr "Wird in Shortcodes verwendet, zum Beispiel project=\"sommerfest\". Kleinbuchstaben, Ziffern und Bindestriche. Bleibt das Feld leer, wird der Kurzname aus dem Namen gebildet."
+
+msgid "Used in the shortcode. If empty, it is created from the name."
+msgstr "Wird im Shortcode verwendet. Bleibt das Feld leer, wird der Kurzname aus dem Namen gebildet."
+
+msgid "Vatican City"
+msgstr "Vatikanstadt"
+
+msgid "WP-Cron"
+msgstr "WP-Cron"
+
+msgid "Sponsor Manager is incomplete: the autoloader is missing. Please reinstall the plugin."
+msgstr "Sponsor Manager ist unvollständig: Der Autoloader fehlt. Bitte das Plugin neu installieren."
+
+msgid "Sponsor Manager requires PHP %1$s or newer. This site runs PHP %2$s."
+msgstr "Sponsor Manager benötigt PHP %1$s oder neuer. Diese Website läuft mit PHP %2$s."
+
+msgid "Sponsor Manager requires WordPress %1$s or newer. This site runs WordPress %2$s."
+msgstr "Sponsor Manager benötigt WordPress %1$s oder neuer. Diese Website läuft mit WordPress %2$s."
+
+msgid "SponMan – Sponsor Manager"
+msgstr "SponMan – Sponsor Manager"
+
+msgid "Sponsor Manager"
+msgstr "Sponsor Manager"
+
+msgid "Sponsor Manager:"
+msgstr "Sponsor Manager:"
+
+msgid "Website display"
+msgstr "Anzeige auf der Website"
+
+msgid "Website"
+msgstr "Website"
+
+msgid "Welcome to Sponsor Manager"
+msgstr "Willkommen beim Sponsor Manager"
+
+msgid "Welcome"
+msgstr "Willkommen"
+
+msgid "Will be added"
+msgstr "Wird hinzugefügt"
+
+msgid "Will be left unchanged"
+msgstr "Bleibt unverändert"
+
+msgid "Will be updated"
+msgstr "Wird aktualisiert"
+
+msgid "With a selection, only sponsors assigned to one of these entries are shown."
+msgstr "Mit einer Auswahl werden nur Sponsoren gezeigt, die einem dieser Einträge zugeordnet sind."
+
+msgid "Without a selection, sponsors of all categories are shown."
+msgstr "Ohne Auswahl werden Sponsoren aller Kategorien gezeigt."
+
+msgid "WordPress version"
+msgstr "WordPress-Version"
+
+msgid "Year"
+msgstr "Jahr"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "You are not allowed to change the publication."
+msgstr "Für das Ändern der Veröffentlichung fehlt die Berechtigung."
+
+msgid "You are not allowed to do this."
+msgstr "Für diese Aktion fehlt die Berechtigung."
+
+msgid "You are not allowed to view this page."
+msgstr "Für diese Seite fehlt die Berechtigung."
+
+msgid "Your own reference number, optional. Each number can be used only once."
+msgstr "Eigene Referenznummer, optional. Jede Nummer kann nur einmal vergeben werden."
+
+msgid "Your user account may not create categories or sponsors. This step is skipped."
+msgstr "Dieses Benutzerkonto darf keine Kategorien oder Sponsoren anlegen. Der Schritt wird übersprungen."
+
+msgid "— Do not import —"
+msgstr "— Nicht importieren —"
+
+msgid "— Nobody —"
+msgstr "— Niemand —"
+
+msgid "— Not specified —"
+msgstr "— Keine Angabe —"
+
+msgid "— Settings of this block —"
+msgstr "— Einstellungen dieses Blocks —"
+
+msgid "A change is not visible on the website"
+msgstr "Eine Änderung ist auf der Website nicht zu sehen"
+
+msgid "A sponsor does not appear on the website"
+msgstr "Ein Sponsor erscheint nicht auf der Website"
+
+msgid "Add the sponsors with logo, website and description, or import an existing list as a CSV file."
+msgstr "Sponsoren mit Logo, Website und Beschreibung anlegen oder eine vorhandene Liste als CSV-Datei importieren."
+
+msgid "All sponsors with contact data, logo, description, categories and projects. Only sponsors with the option \"Show on the website\" appear publicly. Archived sponsors are hidden everywhere and can be restored or deleted for good."
+msgstr "Alle Sponsoren mit Kontaktdaten, Logo, Beschreibung, Kategorien und Projekten. Öffentlich erscheinen nur Sponsoren mit der Option „Auf der Website anzeigen“. Archivierte Sponsoren sind überall ausgeblendet und lassen sich wiederherstellen oder endgültig löschen."
+
+msgid "Assign sponsors to a project, an event or a department and show only those on a page."
+msgstr "Sponsoren einem Projekt, einer Veranstaltung oder einer Abteilung zuordnen und auf einer Seite nur diese zeigen."
+
+msgid "Attributes can be combined. In the block editor, the block \"Sponsors\" offers the same without a shortcode."
+msgstr "Die Angaben lassen sich kombinieren. Im Block-Editor bietet der Block „Sponsoren“ dasselbe ohne Shortcode."
+
+msgid "Check that \"Show on the website\" is ticked, that the sponsor is not archived and that the page does not filter by another category or project."
+msgstr "Prüfen, ob „Auf der Website anzeigen“ angehakt ist, der Sponsor nicht archiviert ist und die Seite nicht nach einer anderen Kategorie oder einem anderen Projekt filtert."
+
+msgid "Create categories, for example main sponsor, partner and supporter."
+msgstr "Kategorien anlegen, zum Beispiel Hauptsponsor, Partner und Förderer."
+
+msgid "Does the plugin keep my data when it is deactivated?"
+msgstr "Bleiben die Daten erhalten, wenn das Plugin deaktiviert wird?"
+
+msgid "Exports all sponsors as a CSV file for spreadsheets and imports sponsors from a CSV file. The import shows a check before anything is saved."
+msgstr "Exportiert alle Sponsoren als CSV-Datei für Tabellenprogramme und importiert Sponsoren aus einer CSV-Datei. Der Import zeigt eine Prüfung, bevor etwas gespeichert wird."
+
+msgid "First steps"
+msgstr "Erste Schritte"
+
+msgid "For support requests, please include the versions shown under System status."
+msgstr "Bei Supportanfragen bitte die Versionen aus dem Systemstatus angeben."
+
+msgid "Group the sponsors, for example main sponsor and partner. On the website they serve as headings and filters."
+msgstr "Gliedern die Sponsoren, zum Beispiel in Hauptsponsor und Partner. Auf der Website dienen sie als Überschriften und Filter."
+
+msgid "Help"
+msgstr "Hilfe"
+
+msgid "Insert the shortcode [sponsor_manager] or the block \"Sponsors\" into a page."
+msgstr "Den Shortcode [sponsor_manager] oder den Block „Sponsoren“ in eine Seite einfügen."
+
+msgid "Leads through the first steps and can create sample data. It can be run again at any time."
+msgstr "Führt durch die ersten Schritte und kann Beispieldaten anlegen. Lässt sich jederzeit erneut starten."
+
+msgid "Only name, logo, description and website of published sponsors. Address, phone, e-mail and internal notes are never shown on the website."
+msgstr "Nur Name, Logo, Beschreibung und Website veröffentlichter Sponsoren. Anschrift, Telefon, E-Mail und interne Notizen erscheinen nie auf der Website."
+
+msgid "Open the privacy tools"
+msgstr "Datenschutzwerkzeuge öffnen"
+
+msgid "Optional: save your own design under Displays and use it on several pages."
+msgstr "Optional: unter „Darstellungen“ eine eigene Gestaltung speichern und auf mehreren Seiten verwenden."
+
+msgid "Organization, currency and what happens to the data when the plugin is deleted."
+msgstr "Organisation, Währung und was mit den Daten geschieht, wenn das Plugin gelöscht wird."
+
+msgid "Privacy"
+msgstr "Datenschutz"
+
+msgid "Questions and answers"
+msgstr "Fragen und Antworten"
+
+msgid "Saved designs with their own selection, layout and colours. Each display has a shortcode and can be chosen in the block."
+msgstr "Gespeicherte Gestaltungen mit eigener Auswahl, Anordnung und Farben. Jede Darstellung hat einen Shortcode und lässt sich im Block auswählen."
+
+msgid "Shortcodes"
+msgstr "Shortcodes"
+
+msgid "Sponsor Manager is developed by WP-in. Further information and contact:"
+msgstr "Sponsor Manager wird von WP-in entwickelt. Weitere Informationen und Kontakt:"
+
+msgid "Sponsor data stays on this website. The plugin supports the privacy tools of WordPress: data stored for an e-mail address can be exported, and an erasure request removes contact data and internal notes while the sponsor itself is kept. A suggested text for the privacy policy is offered in the privacy policy guide of WordPress."
+msgstr "Die Sponsorendaten bleiben auf dieser Website. Das Plugin unterstützt die Datenschutzwerkzeuge von WordPress: Die zu einer E-Mail-Adresse gespeicherten Daten lassen sich exportieren, und eine Löschanfrage entfernt Kontaktdaten und interne Notizen, während der Sponsor selbst erhalten bleibt. Einen Textvorschlag für die Datenschutzerklärung bietet der Leitfaden zur Datenschutzerklärung von WordPress."
+
+msgid "Support"
+msgstr "Support"
+
+msgid "The menu at a glance"
+msgstr "Das Menü im Überblick"
+
+msgid "The plugin renews its own cache after every change and asks common cache plugins to clear theirs. If the old page still appears, clear the cache of the cache plugin, of the hosting provider or of the CDN by hand, and reload the page in the browser."
+msgstr "Das Plugin erneuert seinen eigenen Zwischenspeicher nach jeder Änderung und fordert gängige Cache-Plugins auf, ihren zu leeren. Erscheint weiterhin die alte Seite: den Cache des Cache-Plugins, des Hosting-Anbieters oder des CDN von Hand leeren und die Seite im Browser neu laden."
+
+msgid "Tick \"Show on the website\" for every sponsor that may appear publicly."
+msgstr "Bei jedem Sponsor, der öffentlich erscheinen darf, „Auf der Website anzeigen“ anhaken."
+
+msgid "Versions and the state of the database. Useful to have at hand for support requests."
+msgstr "Versionen und Zustand der Datenbank. Hilfreich bei Supportanfragen."
+
+msgid "Which data is public?"
+msgstr "Welche Daten sind öffentlich?"
+
+msgid "Yes. Deactivating and deleting keep all data, unless the removal of all data is switched on in the settings."
+msgstr "Ja. Beim Deaktivieren und Löschen bleiben alle Daten erhalten, außer das Entfernen aller Daten ist in den Einstellungen eingeschaltet."
+
+msgid "Create sample data: three sponsors with logos, two categories, a project and a display"
+msgstr "Beispieldaten anlegen: drei Sponsoren mit Logos, zwei Kategorien, ein Projekt und eine Darstellung"
+
+msgid "Manage sponsors, sponsor categories and public sponsor displays directly in WordPress."
+msgstr "Sponsoren, Sponsorenkategorien und öffentliche Sponsorendarstellungen direkt in WordPress verwalten."
+
+msgid "Sample data from the setup assistant is present. Sample sponsors appear on the website like real sponsors."
+msgstr "Es sind Beispieldaten aus dem Einrichtungsassistenten vorhanden. Beispiel-Sponsoren erscheinen auf der Website wie echte Sponsoren."
+
+msgid "Sample display"
+msgstr "Beispiel-Darstellung"
+
+msgid "Sample project created by the setup assistant."
+msgstr "Beispielprojekt, vom Einrichtungsassistenten angelegt."
+
+msgid "Sample sponsors: %1$d, sample categories: %2$d, sample projects: %3$d, sample displays: %4$d, sample logos: %5$d. Removing them deletes only these records and logos, including changes made to them. Your own data is kept."
+msgstr "Beispiel-Sponsoren: %1$d, Beispiel-Kategorien: %2$d, Beispiel-Projekte: %3$d, Beispiel-Darstellungen: %4$d, Beispiel-Logos: %5$d. Beim Entfernen werden nur diese Datensätze und Logos gelöscht, einschließlich daran vorgenommener Änderungen. Eigene Daten bleiben erhalten."
+
+msgid "Summer festival (sample)"
+msgstr "Sommerfest (Beispiel)"
+
+msgid "The sponsor could not be deleted."
+msgstr "Der Sponsor konnte nicht gelöscht werden."
+
+msgid "The sponsor could not be saved. Please check the values."
+msgstr "Der Sponsor konnte nicht gespeichert werden. Bitte die Angaben prüfen."
+
+msgid "Active plugins"
+msgstr "Aktive Plugins"
+
+msgid "Active theme"
+msgstr "Aktives Theme"
+
+msgid "Become a sponsor"
+msgstr "Sponsor werden"
+
+msgid "Border width"
+msgstr "Rahmenstärke"
+
+msgid "Columns on phones"
+msgstr "Spalten auf Smartphones"
+
+msgid "Columns on tablets"
+msgstr "Spalten auf Tablets"
+
+msgid "Copied"
+msgstr "Kopiert"
+
+msgid "Copy report"
+msgstr "Bericht kopieren"
+
+msgid "Copy this text into a support request. It contains versions, technical settings and the number of records, but no sponsor data, no contact data and no keys."
+msgstr "Dieser Text kann in eine Support-Anfrage kopiert werden. Er enthält Versionen, technische Einstellungen und die Anzahl der Datensätze, aber keine Sponsorendaten, keine Kontaktdaten und keine Schlüssel."
+
+msgid "Data"
+msgstr "Daten"
+
+msgid "Diagnostic report"
+msgstr "Diagnosebericht"
+
+msgid "For screens up to 600 pixels wide. 0 chooses the number automatically."
+msgstr "Für Bildschirme bis 600 Pixel Breite. 0 wählt die Anzahl automatisch."
+
+msgid "For screens up to 900 pixels wide. 0 chooses the number automatically."
+msgstr "Für Bildschirme bis 900 Pixel Breite. 0 wählt die Anzahl automatisch."
+
+msgid "For the sponsor list."
+msgstr "Für die Sponsorenliste."
+
+msgid "Inner spacing"
+msgstr "Innenabstand"
+
+msgid "Logo and contact data of the organization appear on the website only where the shortcode [sponsor_manager_contact] is used."
+msgstr "Logo und Kontaktdaten der Organisation erscheinen auf der Website nur dort, wo der Shortcode [sponsor_manager_contact] eingesetzt ist."
+
+msgid "Only with a border."
+msgstr "Nur mit Rahmen."
+
+msgid "Parent theme"
+msgstr "Eltern-Theme"
+
+msgid "Space between the box and its content. Only with a background color or a border."
+msgstr "Abstand zwischen Kasten und Inhalt. Nur mit Hintergrundfarbe oder Rahmen."
+
+msgid "Table is missing"
+msgstr "Tabelle fehlt"
+
+msgid "Theme and plugins"
+msgstr "Theme und Plugins"
+
+msgid "Width of the logo column"
+msgstr "Breite der Logospalte"
+
+#. translators: %s: name of the display that was copied.
+msgid "%s (copy)"
+msgstr "%s (Kopie)"
+
+msgid "All sponsors"
+msgstr "Alle Sponsoren"
+
+msgid "Copy"
+msgstr "Kopieren"
+
+msgid "Copy created. Name, short name and settings can be changed here; the original is unchanged."
+msgstr "Kopie angelegt. Name, Kurzname und Einstellungen lassen sich hier ändern; das Original bleibt unverändert."
+
+msgid "Copy shortcode"
+msgstr "Shortcode kopieren"
+
+msgid "Duplicate"
+msgstr "Duplizieren"
+
+msgid "Recently added"
+msgstr "Zuletzt hinzugefügt"
+
+msgid "Sponsors per page"
+msgstr "Sponsoren pro Seite"
+
+msgid "Back to the sponsors"
+msgstr "Zurück zu den Sponsoren"
+
+msgid "Change order"
+msgstr "Reihenfolge ändern"
+
+msgid "Drag the sponsors into the order in which displays sorted by position show them, or use the arrow buttons. Archived sponsors are not listed."
+msgstr "Die Sponsoren in die Reihenfolge ziehen, in der nach Position sortierte Darstellungen sie zeigen, oder die Pfeilschaltflächen verwenden. Archivierte Sponsoren sind nicht aufgeführt."
+
+#. translators: %s: sponsor name.
+msgid "Move %s down"
+msgstr "%s nach unten verschieben"
+
+#. translators: %s: sponsor name.
+msgid "Move %s up"
+msgstr "%s nach oben verschieben"
+
+msgid "No sponsors found."
+msgstr "Keine Sponsoren gefunden."
+
+msgid "Only the sponsors of this category change places; all others keep their position in between."
+msgstr "Nur die Sponsoren dieser Kategorie tauschen die Plätze; alle anderen behalten ihre Position dazwischen."
+
+msgid "Order of the sponsors"
+msgstr "Reihenfolge der Sponsoren"
+
+msgid "Order on the website"
+msgstr "Reihenfolge auf der Website"
+
+msgid "Order saved."
+msgstr "Reihenfolge gespeichert."
+
+msgid "Projects and departments"
+msgstr "Projekte und Abteilungen"
+
+msgid "Save order"
+msgstr "Reihenfolge speichern"
+
+msgid "There are more than 1,000 sponsors. Their order cannot be changed by dragging; please use the field \"Position\" in the form of each sponsor."
+msgstr "Es gibt mehr als 1.000 Sponsoren. Ihre Reihenfolge lässt sich nicht per Ziehen ändern; dafür bitte das Feld „Position“ im Formular des jeweiligen Sponsors verwenden."
+
+#. translators: 1: column name, 2: value from the file
+msgid "%1$s: \"%2$s\" could not be created and is left out."
+msgstr "%1$s: „%2$s“ konnte nicht angelegt werden und wird ausgelassen."
+
+#. translators: 1: column name, 2: value from the file
+msgid "%1$s: \"%2$s\" does not exist yet and will be created."
+msgstr "%1$s: „%2$s“ gibt es noch nicht und wird angelegt."
+
+msgid "All statuses"
+msgstr "Alle Status"
+
+msgid "Categories and projects that do not exist"
+msgstr "Kategorien und Projekte, die es noch nicht gibt"
+
+msgid "Create categories and projects from the file that do not exist yet"
+msgstr "Kategorien und Projekte aus der Datei anlegen, die es noch nicht gibt"
+
+msgid "Download these lines as CSV"
+msgstr "Diese Zeilen als CSV herunterladen"
+
+msgid "Downloads the sponsors as a CSV file for spreadsheet programs. Without a filter, all sponsors are exported, including archived ones."
+msgstr "Lädt die Sponsoren als CSV-Datei für Tabellenprogramme herunter. Ohne Filter werden alle Sponsoren exportiert, auch archivierte."
+
+msgid "Group by"
+msgstr "Gruppieren nach"
+
+msgid "Group headings"
+msgstr "Überschriften der Gruppen"
+
+msgid "Group with headings"
+msgstr "Mit Überschriften gruppieren"
+
+msgid "Name public"
+msgstr "Name öffentlich"
+
+msgid "Only needed for displays grouped by project or department. Without it, the name stays internal."
+msgstr "Nur nötig für Darstellungen, die nach Projekt oder Abteilung gruppiert sind. Ohne die Freigabe bleibt der Name intern."
+
+msgid "Project or department (only those released for the website)"
+msgstr "Projekt oder Abteilung (nur für die Website freigegebene)"
+
+msgid "The name may appear as a heading on the website"
+msgstr "Der Name darf als Überschrift auf der Website erscheinen"
+
+msgid "Without this, unknown names are reported and left out. New entries are created as projects, not departments; their names are not released for the website."
+msgstr "Ohne diese Option werden unbekannte Namen gemeldet und ausgelassen. Neue Einträge entstehen als Projekte, nicht als Abteilungen; ihre Namen sind nicht für die Website freigegeben."
+
+msgid "Grouped by project or department. Only names released for the website become headings."
+msgstr "Gruppiert nach Projekt oder Abteilung. Nur für die Website freigegebene Namen werden zu Überschriften."
+
+msgid "Manage sponsors, categories, projects and departments here and show the published sponsors on the website."
+msgstr "Hier lassen sich Sponsoren, Kategorien, Projekte und Abteilungen verwalten und die veröffentlichten Sponsoren auf der Website zeigen."
+
+msgid "Contracts, payments and advertising spaces are planned for a separate Pro version."
+msgstr "Verträge, Zahlungen und Werbeflächen sind für eine eigene Pro-Version geplant."
+
+msgid "Roles & permissions"
+msgstr "Rollen & Berechtigungen"
+
+msgid "Decides which user role may do what in the plugin. Four roles for sponsoring staff are included."
+msgstr "Legt fest, welche Benutzerrolle im Plugin was darf. Vier Rollen für das Sponsoring-Team sind enthalten."
+
+msgid "Sponsoring manager"
+msgstr "Sponsoring-Manager"
+
+msgid "Sponsoring staff"
+msgstr "Sponsoring-Mitarbeiter"
+
+msgid "Sponsoring finance"
+msgstr "Sponsoring-Finanzen"
+
+msgid "Sponsoring read-only"
+msgstr "Sponsoring (nur Lesen)"
+
+msgid "View the dashboard"
+msgstr "Dashboard ansehen"
+
+msgid "Figures and charts, the help page and the menu itself."
+msgstr "Kennzahlen und Diagramme, die Hilfe-Seite und das Menü selbst."
+
+msgid "View sponsors"
+msgstr "Sponsoren ansehen"
+
+msgid "Sponsor list with contact data and internal notes, categories, projects and departments."
+msgstr "Sponsorenliste mit Kontaktdaten und internen Notizen, Kategorien, Projekte und Abteilungen."
+
+msgid "Edit sponsors"
+msgstr "Sponsoren bearbeiten"
+
+msgid "Add, change, archive and sort sponsors, categories, projects and departments."
+msgstr "Sponsoren, Kategorien, Projekte und Abteilungen anlegen, ändern, archivieren und sortieren."
+
+msgid "Publish on the website"
+msgstr "Auf der Website veröffentlichen"
+
+msgid "Decide which sponsors appear on the website, and manage the displays."
+msgstr "Festlegen, welche Sponsoren auf der Website erscheinen, und die Darstellungen verwalten."
+
+msgid "Delete archived sponsors, categories, projects and departments for good."
+msgstr "Archivierte Sponsoren, Kategorien, Projekte und Abteilungen endgültig löschen."
+
+msgid "Export data"
+msgstr "Daten exportieren"
+
+msgid "Download all sponsors with their contact data as a CSV file."
+msgstr "Alle Sponsoren mit ihren Kontaktdaten als CSV-Datei herunterladen."
+
+msgid "Import data"
+msgstr "Daten importieren"
+
+msgid "Create and update sponsors from a CSV file."
+msgstr "Sponsoren aus einer CSV-Datei anlegen und aktualisieren."
+
+msgid "Manage settings"
+msgstr "Einstellungen verwalten"
+
+msgid "Settings, setup, system status and database updates."
+msgstr "Einstellungen, Einrichtung, Systemstatus und Datenbankaktualisierungen."
+
+msgid "Decide here which user role may do what in Sponsor Manager. The four Sponsor Manager roles give access to this plugin only, not to posts, pages or users. A role is given to a user in the user profile."
+msgstr "Hier wird festgelegt, welche Benutzerrolle im Sponsor Manager was darf. Die vier Rollen des Sponsor Managers geben nur Zugriff auf dieses Plugin, nicht auf Beiträge, Seiten oder Benutzer. Eine Rolle wird einem Benutzer in dessen Profil zugewiesen."
+
+msgid "Open the user list"
+msgstr "Benutzerliste öffnen"
+
+msgid "Only users who may change the roles of other users can change these permissions."
+msgstr "Diese Berechtigungen kann nur ändern, wer die Rollen anderer Benutzer ändern darf."
+
+msgid "Permission"
+msgstr "Berechtigung"
+
+msgid "Administrators always have all permissions. Editing and deleting include viewing the sponsors."
+msgstr "Administratoren haben immer alle Berechtigungen. Bearbeiten und Löschen schließen das Ansehen der Sponsoren ein."
+
+msgid "Save permissions"
+msgstr "Berechtigungen speichern"
+
+msgid "Restore defaults of the Sponsor Manager roles"
+msgstr "Standard der Sponsor-Manager-Rollen wiederherstellen"
+
+msgid "Give the four Sponsor Manager roles their default permissions again? Other roles are not changed."
+msgstr "Den vier Rollen des Sponsor Managers wieder ihre Standardberechtigungen geben? Andere Rollen bleiben unverändert."
+
+msgid "Permissions saved."
+msgstr "Berechtigungen gespeichert."
+
+msgid "The Sponsor Manager roles have their default permissions again."
+msgstr "Die Rollen des Sponsor Managers haben wieder ihre Standardberechtigungen."
+
+msgid "For developers"
+msgstr "Für Entwickler"
+
+msgid "Other programs can read and change the data through the REST API of WordPress. All routes start with this address:"
+msgstr "Andere Programme können die Daten über die REST-API von WordPress lesen und ändern. Alle Routen beginnen mit dieser Adresse:"
+
+msgid "Only the routes below \"public\" are open to everyone, and they return nothing but name, logo, description, website and categories of published sponsors. All other routes need a signed-in user with the matching permission, for example with an application password from the user profile. An OPTIONS request to a route lists its fields."
+msgstr "Nur die Routen unter „public“ sind für alle offen, und sie liefern ausschließlich Name, Logo, Beschreibung, Website und Kategorien veröffentlichter Sponsoren. Alle anderen Routen brauchen einen angemeldeten Benutzer mit der passenden Berechtigung, zum Beispiel über ein Anwendungspasswort aus dem Benutzerprofil. Eine OPTIONS-Anfrage an eine Route nennt deren Felder."
+
+msgid "Hooks for own code: the filters sponman_public_sponsor_data and sponman_rest_public_enabled change or switch off the public routes; extensions add their modules on the action sponman_register_modules."
+msgstr "Hooks für eigenen Code: Die Filter sponman_public_sponsor_data und sponman_rest_public_enabled ändern die öffentlichen Routen oder schalten sie ab; Erweiterungen melden ihre Module über die Action sponman_register_modules an."
+
+msgid "Published sponsors with their public fields. Open to everyone. Filters: category, project, orderby, limit."
+msgstr "Veröffentlichte Sponsoren mit ihren öffentlichen Feldern. Für alle offen. Filter: category, project, orderby, limit."
+
+msgid "One published sponsor with its public fields. Open to everyone."
+msgstr "Ein veröffentlichter Sponsor mit seinen öffentlichen Feldern. Für alle offen."
+
+msgid "List sponsors with all fields, or add one."
+msgstr "Sponsoren mit allen Feldern auflisten oder einen anlegen."
+
+msgid "Read, change or archive one sponsor; DELETE with force=true deletes it for good."
+msgstr "Einen Sponsor lesen, ändern oder archivieren; DELETE mit force=true löscht ihn endgültig."
+
+msgid "Read, change or delete one category."
+msgstr "Eine Kategorie lesen, ändern oder löschen."
+
+msgid "Read, change or delete one project or department."
+msgstr "Ein Projekt oder eine Abteilung lesen, ändern oder löschen."
+
+msgid "List saved displays, or add one."
+msgstr "Gespeicherte Darstellungen auflisten oder eine anlegen."
+
+msgid "Read, change or delete one saved display."
+msgstr "Eine gespeicherte Darstellung lesen, ändern oder löschen."
+
+msgid "Figures of the dashboard. Filters: year, category, project."
+msgstr "Kennzahlen des Dashboards. Filter: year, category, project."
+
+msgid "The entry could not be deleted."
+msgstr "Der Eintrag konnte nicht gelöscht werden."
+
+msgid "The entry could not be saved. Please check the values."
+msgstr "Der Eintrag konnte nicht gespeichert werden. Bitte die Werte prüfen."
+
+msgid "Address"
+msgstr "Anschrift"
+
+msgid "Logo and contact data of the organization appear on the website only where the block \"Sponsor contact\" or the shortcode [sponsor_manager_contact] is used."
+msgstr "Logo und Kontaktdaten der Organisation erscheinen auf der Website nur dort, wo der Block „Sponsoren-Kontakt“ oder der Shortcode [sponsor_manager_contact] verwendet wird."
+
+msgid "Contact box on the website"
+msgstr "Kontaktblock auf der Website"
+
+msgid "Text of the button"
+msgstr "Text der Schaltfläche"
+
+msgid "Contact box with logo, name, address, e-mail, phone and website of the organization from the settings and a button to get in touch, for example below the sponsors. Also available as the block \"Sponsor contact\"."
+msgstr "Kontaktblock mit Logo, Name, Anschrift, E-Mail, Telefon und Website der Organisation aus den Einstellungen und einer Schaltfläche zur Kontaktaufnahme, zum Beispiel unter den Sponsoren. Auch als Block „Sponsoren-Kontakt“ verfügbar."
+
+msgid "Sponsor contact"
+msgstr "Sponsoren-Kontakt"
+
+msgid "Shows logo and contact data of the organization, with a button to get in touch."
+msgstr "Zeigt Logo und Kontaktdaten der Organisation, mit einer Schaltfläche zur Kontaktaufnahme."
+
+msgid "No contact data to show yet. Enter it under Sponsor Manager, Settings."
+msgstr "Noch keine Kontaktdaten vorhanden. Sie werden unter Sponsor Manager, Einstellungen eingetragen."
+
+msgid "Content"
+msgstr "Inhalt"
+
+msgid "Show a heading"
+msgstr "Überschrift anzeigen"
+
+msgid "Heading"
+msgstr "Überschrift"
+
+msgid "Heading level"
+msgstr "Überschriftenebene"
+
+msgid "Text above the contact data"
+msgstr "Text über den Kontaktdaten"
+
+msgid "Contact data"
+msgstr "Kontaktdaten"
+
+msgid "The contact data comes from Sponsor Manager, Settings. Empty fields are left out."
+msgstr "Die Kontaktdaten stammen aus Sponsor Manager, Einstellungen. Leere Felder werden ausgelassen."
+
+msgid "Open the settings"
+msgstr "Einstellungen öffnen"
+
+msgid "Button"
+msgstr "Schaltfläche"
+
+msgid "Show the button"
+msgstr "Schaltfläche anzeigen"
+
+msgid "An address or an e-mail address. Empty uses the target from the settings; without any target there is no button."
+msgstr "Eine Adresse oder eine E-Mail-Adresse. Leer gilt das Ziel aus den Einstellungen; ohne Ziel gibt es keine Schaltfläche."
+
+msgid "From the settings, or the target below"
+msgstr "Aus den Einstellungen bzw. das Ziel darunter"
+
+msgid "List categories with their number of sponsors, or add one."
+msgstr "Kategorien mit der Anzahl ihrer Sponsoren auflisten oder eine anlegen."
+
+msgid "List projects and departments with their number of sponsors, or add one. Filters: type, is_active."
+msgstr "Projekte und Abteilungen mit der Anzahl ihrer Sponsoren auflisten oder einen Eintrag anlegen. Filter: type, is_active."
+
+msgid "Name, logo and contact data of the organization from the settings. Needs the permission to change the settings."
+msgstr "Name, Logo und Kontaktdaten der Organisation aus den Einstellungen. Erfordert die Berechtigung, die Einstellungen zu ändern."
+
+msgid "Or another target"
+msgstr "Oder ein anderes Ziel"
+
+msgid "Page of the button"
+msgstr "Seite der Schaltfläche"
+
+msgid "Read the order of the sponsors on the website, or save a new one (ids, optionally within one category)."
+msgstr "Reihenfolge der Sponsoren auf der Website lesen oder eine neue speichern (IDs, wahlweise innerhalb einer Kategorie)."
+
+msgid "The button of the contact box leads to this page, for example the contact page. The link stays correct when the page gets a new address. A page that is not published gives no button."
+msgstr "Die Schaltfläche des Kontaktblocks führt zu dieser Seite, zum Beispiel zur Kontaktseite. Der Link bleibt richtig, wenn die Seite eine neue Adresse bekommt. Eine nicht veröffentlichte Seite ergibt keine Schaltfläche."
+
+msgid "There are too many sponsors to put them in order at once."
+msgstr "Es gibt zu viele Sponsoren, um sie auf einmal zu ordnen."
+
+msgid "Used when no page is chosen: an address, for example of another website, or an e-mail address. Without page and target there is no button."
+msgstr "Gilt, wenn keine Seite gewählt ist: eine Adresse, zum Beispiel einer anderen Website, oder eine E-Mail-Adresse. Ohne Seite und Ziel gibt es keine Schaltfläche."
+
+msgid "— No page —"
+msgstr "— Keine Seite —"
+
+msgid "%s user"
+msgid_plural "%s users"
+msgstr[0] "%s Benutzer"
+msgstr[1] "%s Benutzer"
